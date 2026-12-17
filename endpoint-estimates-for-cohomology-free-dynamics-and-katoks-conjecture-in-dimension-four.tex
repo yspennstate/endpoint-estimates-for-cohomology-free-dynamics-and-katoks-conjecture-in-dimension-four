@@ -35,32 +35,39 @@ conjecture in dimension four}
 Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with
 Axia (BRAG Research Partnership).}
 
-\date{15 December 2026}
+\date{17 December 2026}
 
 \subjclass[2020]{Primary 37C15; Secondary 37A20, 37C10, 37C40}
 \keywords{cohomology-free dynamics, Katok conjecture, Greenfield--Wallach conjecture, cohomological equation,
 topological entropy, Lyapunov exponents}
 
 \begin{abstract}
-A smooth diffeomorphism or flow of a closed manifold is cohomology free if every smooth function is a constant plus
-a smooth coboundary. We show that two orbit segments of such a system whose endpoints are close stay close, with
+A smooth diffeomorphism or flow of a closed connected manifold is cohomology free if every smooth function is a
+constant plus a smooth coboundary. We show that two orbit segments of such a system whose endpoints are close stay close, with
 a loss polynomial in their length, and that the derivative has polynomially growing $L^p$ norms for small $p$.
 Hence the topological entropy and all Lyapunov exponents of the invariant volume vanish. The system is smoothly
-conjugate to a Diophantine translation if and only if a determinant formed from the derivative stays bounded
-along one sequence of orbit segments, for the tangent and for the cotangent cocycle. For a flow on a closed
-oriented four-manifold $M$ with $b_1(M)=1$, the return map to a fibre would violate this bound, so proving the
-bound would exclude that case. We do not prove it, and the case $b_1(M)=2$ is not treated; Katok's conjecture in
-dimension four remains open.
+conjugate to a Diophantine translation or linear flow if and only if a determinant formed from the derivative stays bounded
+along one sequence of orbit segments for each of the tangent and cotangent
+cocycles. On a closed connected oriented four-manifold a cohomology-free
+flow forces the first Betti number to be one or four. For first Betti
+number two, the return map to a global section would preserve a smooth
+field transverse to a surface fibration. This would give two commuting
+surface diffeomorphisms whose joint minimality contradicts their action
+on cohomology. If the first Betti number is four, the flow is smoothly
+conjugate to a Diophantine linear flow. The case of first Betti number
+one remains open.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}\label{sec:intro}
 
-Let $M$ be a closed connected smooth manifold. A smooth diffeomorphism $F$ of $M$ is \emph{cohomology free} if
+Let $M$ be a closed connected smooth manifold. Manifolds are assumed throughout to have positive dimension. A
+smooth diffeomorphism $F$ of $M$ is \emph{cohomology free} if
 every smooth real function $h$ on $M$ can be written as $h=c+u\circ F-u$ with $c\in\R$ and $u$ smooth; a smooth
 flow with generator $X$ is cohomology free if every smooth $h$ is $c+Xu$. A translation of a torus $\T^d$, or a
-linear flow on it, has this property exactly when its translation vector is Diophantine. Katok conjectured that,
+linear flow on it, has this property exactly when its translation vector is Diophantine; we call both
+\emph{Diophantine translations}. Katok conjectured that,
 up to smooth conjugacy, there are no other examples \cite{Hu,KR}. For a single vector field the property is
 equivalent to global hypoellipticity \cite[Theorem~3.10]{FoA}, so for flows the conjecture coincides with the
 conjecture of Greenfield and Wallach \cite{GW} that globally hypoelliptic vector fields exist only on tori.
@@ -72,12 +79,12 @@ linear flow on $\T^3$. Both proofs use the theorem of F.~and J.~Rodriguez Hertz 
 vector field on $M$ fibres over a Diophantine linear flow on the torus of dimension $b_1(M)$. Sandfeldt \cite{Sa}
 proved the Greenfield--Wallach conjecture on all compact nilmanifolds, and showed that a globally hypoelliptic
 flow on a manifold with $b_1(M)\geq\dim M-1$ is smoothly conjugate to a translation flow on a nilmanifold. For
-diffeomorphisms much less is known. Luz and dos Santos \cite{LdS} treated tori of low dimension, and it is not
-known, even on tori of high dimension, whether a cohomology-free diffeomorphism must be homotopic to the identity
+diffeomorphisms much less is known. Luz and dos Santos \cite{LdS} treated tori of low dimension; the question
+whether a cohomology-free diffeomorphism of a torus must be homotopic to the identity is raised in
 \cite[Remark~4]{Sa}.
 
-Our results are of three kinds. The first two concern an arbitrary cohomology-free diffeomorphism or flow, in
-any dimension. The third is an application to flows on four-manifolds.
+The first two results below concern an arbitrary cohomology-free diffeomorphism or flow, in any dimension; the
+third is an application to flows on four-manifolds.
 
 \subsection{Endpoint estimates}
 Write $(F_t)$ for the iterates of the diffeomorphism ($t\in\Z$) or for the flow ($t\in\R$). A cohomology-free
@@ -151,55 +158,76 @@ cocycles. The estimates behind Theorem~\ref{thm:endpoint} give $\int R^A_n\,d\mu
 
 \subsection{Dimension four}
 \begin{theorem}\label{thm:dim4}
-Let $X$ be a cohomology-free vector field on a closed connected oriented four-manifold $M$. Then $b_1(M)\geq1$.
+Let $X$ be a cohomology-free vector field on a closed connected oriented
+four-manifold $M$. Then $b_1(M)\in\{1,4\}$.
 \begin{enumerate}
-\item If $b_1(M)\geq3$, then $b_1(M)=4$ and $X$ is smoothly conjugate to a Diophantine linear flow on $\T^4$.
-\item If $b_1(M)=1$, then, after $X$ is multiplied by a positive constant, $M$ is the mapping torus of an
-orientation-preserving cohomology-free diffeomorphism $F$ of a closed connected oriented three-manifold $S$, and
-$X$ is the suspension vector field. Moreover
+\item If $b_1(M)=4$, then $X$ is smoothly conjugate to a Diophantine
+linear flow on $\T^4$.
+\item If $b_1(M)=1$, then for each primitive $a\in H^1(M;\Z)$ there is
+a smooth submersion $\theta:M\to\T$ with $[d\theta]=a$ and
+$d\theta(X)=c\ne0$ constant. The field $X/|c|$ is smoothly conjugate to
+the unit suspension of an orientation-preserving cohomology-free
+diffeomorphism $F$ of the closed connected oriented three-manifold
+$S=\theta^{-1}(0)$. It satisfies
 \begin{equation*}\label{eq:H}
-\ker\big(F^*-I\mid H^1(S;\R)\big)=0, \tag{H}
+ \ker(F^*-I\mid H^1(S;\R))=0, \tag{H}
 \end{equation*}
-and $\min_{y\in S}R^A_n(y)\to\infty$ as $n\to\infty$ for $A=DF$ or for $A=(DF)^{-*}$.
+and $\min_{y\in S}R^A_n(y)\to\infty$ as $n\to\infty$ for at least one
+of $A=DF$ and $A=(DF)^{-*}$.
 \end{enumerate}
 \end{theorem}
 
-Part (1) is a consequence of results of Sandfeldt \cite{Sa} and Forni \cite{FoA}; it is included to complete the
-list of cases. Part (2) is proved in Section~\ref{sec:dim4}. The theorem says nothing about the case
-$b_1(M)=2$, where the fibration of \cite{RH} has surface fibres over $\T^2$. That case is not treated here.
+The conclusion for $b_1(M)\ge3$ follows from Sandfeldt \cite{Sa} and
+Forni \cite{FoA}. We also give a proof using invariant vector fields.
+For any positive first Betti number the construction of
+Proposition~\ref{prop:reduction} gives a global section in each primitive
+class with first return time $1/|c|$. In particular, if $b_1(M)=2$,
+a coordinate circle in the two-torus of \cite{RH} lifts to a
+three-dimensional section. Its return map covers a Diophantine circle
+rotation with connected surface fibres and fixes one dimension in first
+cohomology. We exclude this possibility using the action on the surfaces.
 
 \begin{corollary}\label{cor:dim4}
-Katok's conjecture holds for flows on closed connected oriented four-manifolds if and only if the following two
-statements hold.
+Consider the following two assertions.
 \begin{enumerate}
-\item[(a)] No closed connected oriented four-manifold with $b_1=2$ carries a cohomology-free vector field.
-\item[(b)] No closed connected oriented three-manifold $S$ carries an orientation-preserving cohomology-free
-diffeomorphism $F$ satisfying \eqref{eq:H}.
+\item[(a)] No closed connected oriented three-manifold $S$ carries an
+orientation-preserving cohomology-free diffeomorphism $F$ with
+$\dim\ker(F^*-I\mid H^1(S;\R))=1$.
+\item[(b)] No such manifold carries an orientation-preserving
+cohomology-free diffeomorphism satisfying \eqref{eq:H}.
 \end{enumerate}
-Statement \textup{(b)} holds if and only if every such $F$ satisfies \eqref{eq:16} for both cocycles.
+Assertion \textup{(a)} holds. Assertion \textup{(b)} is equivalent to
+Katok's conjecture for flows on closed connected oriented four-manifolds.
+Moreover, every diffeomorphism of the kind excluded in \textup{(b)}
+violates \eqref{eq:16} for at least one of its two cocycles.
 \end{corollary}
 
-So in dimension four we obtain a reduction and not the conjecture. Statement (b) is open, and so is the
-determinant bound that would give it. Section~\ref{sec:dim4} records what we can say about a diffeomorphism $F$ as
-in (b). The eigenvalues of $F^*$ on cohomology are roots of unity, and $S$ is not homotopy equivalent to $\T^3$.
-A question of Luz and dos Santos on powers of cohomology-free diffeomorphisms decides whether the subcase
-$b_1(S)>0$ can be moved to statement (a).
+Thus only the case $b_1(M)=1$ remains open. Assertion (b) is also
+equivalent to the statement that every orientation-preserving
+cohomology-free diffeomorphism of a closed connected oriented
+three-manifold is smoothly conjugate to a Diophantine translation of
+$\T^3$. For a cohomology-free diffeomorphism all cohomological
+eigenvalues are roots of unity, and the eigenvalue one on $H^1$, if
+present, is semisimple. In (b) the manifold $S$ cannot be homotopy
+equivalent to $\T^3$. A positive answer to the question of Luz and dos
+Santos on powers would exclude the subcase $b_1(S)>0$ of (b)
+(Section~\ref{sec:dim4}).
 
 \subsection{Organization}
-Section~\ref{sec:setting} fixes notation and derives the inequality for orbit sums. Section~\ref{sec:sep} proves
-\eqref{eq:sep} and the entropy statement. Section~\ref{sec:deriv} proves \eqref{eq:Lp} and
-Corollary~\ref{cor:entropy}. Section~\ref{sec:criterion} proves Theorem~\ref{thm:criterion} and
-Proposition~\ref{prop:log}. Section~\ref{sec:dim4} proves Theorem~\ref{thm:dim4} and Corollary~\ref{cor:dim4} and
-studies the return map. Section~\ref{sec:open} lists open problems.
+Section~\ref{sec:setting} fixes notation and derives the inequality for orbit sums. The estimate \eqref{eq:sep}
+and the entropy statement are proved in Section~\ref{sec:sep}, and \eqref{eq:Lp} and Corollary~\ref{cor:entropy}
+in Section~\ref{sec:deriv}. Theorem~\ref{thm:criterion} and Proposition~\ref{prop:log} are proved in
+Section~\ref{sec:criterion}. Section~\ref{sec:dim4} contains the proofs of Theorem~\ref{thm:dim4} and
+Corollary~\ref{cor:dim4} and a study of the return map, and Section~\ref{sec:open} lists open problems.
 
-Throughout, $C$ and $c$ denote positive constants that depend only on the system and on fixed auxiliary choices,
-and may change from one display to the next.
+In estimates, $C$ and $c$ denote positive constants that depend only on
+the system and fixed auxiliary choices, and may change from one display
+to the next. Constants in cohomological equations may have either sign.
 
 \section{Setting and a fixed loss of derivatives}\label{sec:setting}
 
 Let $(F_t)$ be the iterates of a smooth diffeomorphism ($t\in\Z$) or a smooth flow ($t\in\R$) of a closed
-connected manifold $M$ of dimension $d$, with $d\geq1$ for diffeomorphisms and $d\geq2$ for flows. We call the two
-cases \emph{maps} and \emph{flows}. Put $Lu=u\circ F_1-u$ for a map and $Lu=Xu$ for a flow with generator $X$. The
+connected manifold $M$ of dimension $d\geq1$. We call the two cases \emph{maps} and \emph{flows}. Put $Lu=u\circ F_1-u$ for a map and $Lu=Xu$ for a flow with generator $X$. The
 standing hypothesis is
 \begin{equation*}\label{eq:CR}
 C^\infty(M,\R)=\R+L\,C^\infty(M,\R). \tag{CR}
@@ -252,10 +280,32 @@ gives \eqref{eq:pair}.
 The scalar equation thus costs a fixed number $r$ of derivatives. The estimates \eqref{eq:return} and
 \eqref{eq:pair} are the only way in which \eqref{eq:CR} enters Section~\ref{sec:sep}.
 
+\emph{Flows on the circle.} Sections~\ref{sec:sep} and~\ref{sec:deriv} use coordinates transverse to the orbits,
+and for flows they assume $d\geq2$. A flow satisfying \eqref{eq:CR} on a manifold of dimension one is treated
+directly. In that case $M$ is diffeomorphic to $\R/\Z$, and the generator $X$ has no zeros by
+Lemma~\ref{lem:loss}, whose proof does not use the dimension. Let $g_0$ be the Riemannian metric on $M$ with
+$g_0(X,X)=1$. Each $F_t$ maps $X$ to $X$, so it is an isometry of $g_0$, and in an arc-length coordinate of $g_0$
+the flow moves every point at unit speed. After a linear change of this coordinate, $F$ is the flow of
+$c\,\partial_\theta$ on $\R/\Z$ with $c\neq0$. This is a linear flow on $\T^1$, and it is Diophantine because
+$|mc|\geq|c|$ for every nonzero integer $m$. The fixed metric is $e^{2\sigma}g_0$ with $\sigma$ smooth, so
+\[
+\|DF_t(x)\|=\|DF_t(x)^{-1}\|^{-1}=e^{\sigma(F_tx)-\sigma(x)},\qquad
+\dist(F_tx,F_ty)\leq e^{2\max|\sigma|}\dist(x,y)
+\]
+for all $t\in\R$ and $x,y\in M$. Hence $d_T(x,y)\leq CE_T(x,y)$, and the integrand in \eqref{eq:Lp} is bounded
+uniformly in $T$, so Theorem~\ref{thm:endpoint} holds with any positive $a_1$, $a_2$ and $p$. The maps $F_t$ are
+equicontinuous, so the topological entropy is zero, and the other two statements of
+Corollary~\ref{cor:entropy} follow from the bound on $\|DF_t\|$. The normalized arc length of $g_0$ is an
+invariant probability measure and therefore equals $\mu$, so the metric with volume $\mu$ is a constant multiple
+of $g_0$. For this metric $B_j(y)B_j(y)^*=1$ in \eqref{eq:RA}, hence $R^A_n=0$ for both cocycles and all $n$.
+This gives Proposition~\ref{prop:log} for these flows, and both statements of the equivalence in
+Theorem~\ref{thm:criterion} hold.
+
 \section{Polynomial separation}\label{sec:sep}
 
 We prove \eqref{eq:sep} and the vanishing of the topological entropy. The hypothesis \eqref{eq:CR} is in force,
-and $r$ is the integer of Lemma~\ref{lem:loss}.
+and $r$ is the integer of Lemma~\ref{lem:loss}. For flows we assume $d\geq2$; flows on the circle were treated at
+the end of Section~\ref{sec:setting}.
 
 \subsection{Return distances}
 Put $d_0=d$ for a map and $d_0=d-1$ for a flow. For a map put $\tau=1$. For a flow we use flow boxes
@@ -293,31 +343,36 @@ the right side of \eqref{eq:retdist}, then $t=t'$ for a map, and $|t-t'|<\tau$, 
 $|t-t'|\leq c^{-1}\dist(F_tz,F_{t'}z)$, for a flow.
 
 \subsection{Matching visits}
-Fix $T\geq1$ and put $\Delta=c_\tau(1+T)^{-q}$, where we reduce $c_\tau$ so that $\Delta$ is smaller than the
-injectivity radius and than the size of the flow boxes. Let $C_0\geq1$ bound the Lipschitz constants of $F_t$,
+Fix $T\geq1$ and put $\Delta=c_\tau(1+T)^{-q}$, where we reduce $c_\tau$ so that $\Delta\leq1$ and $\Delta$ is
+smaller than the injectivity radius and than the size of the flow boxes. Let $C_0\geq1$ bound the Lipschitz constants of $F_t$,
 $0\leq t\leq1$, and put
 \[
 \rho=c_1\Delta/(1+T)
 \]
-with a small constant $c_1$ to be fixed.
+with a small constant $c_1\in(0,1]$ to be fixed. In particular $\rho\leq1/2$.
 
 \begin{lemma}\label{lem:match}
-There is $c_2>0$ such that, if $E_T(x,y)\leq c_2\rho^{r+1}$, then for every point $F_ty$ of the segment of $y$
-there is a point $F_sx$ of the segment of $x$ within distance $\rho$. Here $0\leq t,s<T$ for a map and
-$0\leq t,s\leq T$ for a flow.
+There is $c_2\in(0,1]$, depending only on $F$, the metric and $r$, with the following property. If
+$E_T(x,y)\leq c_2\rho^{r+1}$, then for every point $F_ty$ of the segment of $y$ there is a point $F_sx$ of the
+segment of $x$ within distance $\rho$. Here $0\leq t,s<T$ for a map and $0\leq t,s\leq T$ for a flow. The
+constant $c_2$ does not depend on $T$ or on the choice of $c_1\in(0,1]$.
 \end{lemma}
 
 \begin{proof}
 If not, the ball of radius $\rho$ about $F_ty$ misses the segment of $x$. Take a nonnegative bump $\varphi$
 supported in that ball and equal to one on the ball of half the radius, with $\|\varphi\|_{C^r}\leq C\rho^{-r}$.
-Then $S_T\varphi(x)=0$, while $S_T\varphi(y)\geq1$ for a map and $S_T\varphi(y)\geq c\rho$ for a flow, by bounded
-speed (also when $t$ is an endpoint of $[0,T]$). By \eqref{eq:pair},
-$c\rho\leq C\rho^{-r}c_2\rho^{r+1}$, which is false when $c_2$ is small.
+Then $S_T\varphi(x)=0$. For a map $S_T\varphi(y)\geq1\geq\rho$. For a flow the point $F_{t'}y$ stays in the ball
+of radius $\rho/2$ about $F_ty$ while $|t'-t|\leq\rho/(2\sup|X|)$. The part of this time interval that lies in
+$[0,T]$ has length at least $\min\{\rho/(2\sup|X|),1\}$, also when $t$ is an endpoint of $[0,T]$. Since
+$\rho\leq1$ this gives $S_T\varphi(y)\geq c\rho$. In both cases \eqref{eq:pair} gives
+$c\rho\leq C\rho^{-r}c_2\rho^{r+1}=Cc_2\rho$, with $c$ and $C$ independent of $\rho$, $T$ and $c_1$, which is
+false when $c_2$ is small.
 \end{proof}
 
 \begin{proof}[Proof of \eqref{eq:sep} for maps]
 Suppose first that $E_T(x,y)\leq c_2\rho^{r+1}$. By Lemma~\ref{lem:match} every $F_jy$, $0\leq j<T$, has a match
-$F_{s_j}x$ within distance $\rho$, and we may take $s_0=0$. Then
+$F_{s_j}x$ within distance $\rho$, and we may take $s_0=0$ because
+$\dist(x,y)\leq E_T(x,y)\leq c_2\rho^{r+1}\leq\rho$. Then
 \[
 \dist(F_{s_{j+1}}x,F_{s_j+1}x)\leq\dist(F_{s_{j+1}}x,F_{j+1}y)+\dist(F_1F_jy,F_1F_{s_j}x)\leq\rho+C_0\rho<\Delta
 \]
@@ -339,7 +394,8 @@ $d_T\leq\operatorname{diam}M\leq C\rho^{-r-1}E_T$. In both cases the factor is p
 
 \subsection{A first bound and the entropy}
 For a flow, assume $E_T(x,y)\leq c_2\rho^{r+1}$ and take times $0=t_0<t_1<\dots<t_k=T$ with
-$t_{j+1}-t_j\leq1$ and $k\leq T+2$. Let $F_{s_j}x$ be a match of $F_{t_j}y$, with $s_0=0$. The comparison used
+$t_{j+1}-t_j\leq1$ and $k\leq T+2$. Let $F_{s_j}x$ be a match of $F_{t_j}y$, with $s_0=0$, which is
+allowed since $\dist(x,y)\leq c_2\rho^{r+1}\leq\rho$. The comparison used
 for maps shows that $F_{s_{j+1}}x$ and $F_{s_j+t_{j+1}-t_j}x$ are within $(1+C_0)\rho<\Delta$ of each other; both
 times lie in $[0,T+1]$, so the remark after Lemma~\ref{lem:return} gives
 \[
@@ -369,7 +425,8 @@ h\big(\Psi_z(w,s)\big)=\ell(w)\,\chi(w/\varepsilon)\,\varepsilon^{-1}\psi(s/\var
 extended by zero, where $c_3$ is chosen so that the support lies in the ball of radius $\Delta/4$ about $z$ and
 $\varepsilon<\tau/4$. Then $\|h\|_{C^r}\leq C\varepsilon^{-r}$.
 
-Assume $E_T(x,y)\leq c_2\rho^{r+1}$, and choose $c_1$ small after $c_3$. By \eqref{eq:rough},
+Assume $E_T(x,y)\leq c_2\rho^{r+1}$, and choose $c_1$ small after $c_3$; neither $c_2$ nor $c_3$ depends on
+$c_1$. By \eqref{eq:rough},
 $d_T\leq Cc_1\Delta$. At every time $t\in[0,T]$ with $|t-a|\geq\tau$ the point $F_tx$ is at distance at least
 $\Delta$ from $z$ by Lemma~\ref{lem:return}, so both $F_tx$ and $F_ty$ miss the support of $h$. For $|t-a|<\tau$
 the point $F_tx$ has box coordinates $(0,t-a)$, where $h$ vanishes. Write $F_ay=\Psi_z(w_a,\sigma_a)$; then
@@ -392,7 +449,8 @@ for maps.
 
 \section{Derivative bounds}\label{sec:deriv}
 
-We prove \eqref{eq:Lp} and Corollary~\ref{cor:entropy}, still under \eqref{eq:CR}. The test functions of
+We prove \eqref{eq:Lp} and Corollary~\ref{cor:entropy}, still under \eqref{eq:CR} and with $d\geq2$ for flows.
+The test functions of
 Section~\ref{sec:sep} are now applied to the derivative of the cohomological equation.
 
 \subsection{Paths with errors}
@@ -500,9 +558,10 @@ $\Phi^*G''^{-1}\Phi\leq I$. Hence
 \end{proof}
 
 \subsection{Spatial means and the proof of Corollary~\ref{cor:entropy}}
-By Section~\ref{sec:sep} the topological entropy of $f$ is zero, so its entropy with respect to $\mu$ is zero.
+By Section~\ref{sec:sep} the topological entropy of $f$ is zero, so its entropy with respect to $\mu$ is zero by
+the variational principle.
 Pesin's entropy formula \cite{Pe} for the smooth invariant measure $\mu$ then shows that the sum of the positive
-Lyapunov exponents of $f$ integrates to zero. Since $|\det Df|=1$, all exponents vanish almost everywhere;
+Lyapunov exponents of $f$ integrates to zero. Since $|\det Df|=1$, the exponents sum to zero at almost every point, so all of them vanish almost everywhere;
 ergodicity of $f$ is not needed for this.
 
 Put $g_j(x)=\log\|Df^j(x)\|$, with $g_0=0$. These functions are continuous, nonnegative and subadditive
@@ -517,7 +576,8 @@ unique ergodicity of the flow together with $|g_n(x)-g_n(F_tx)|\leq C$. In both 
 \[
 \limsup_{n\to\infty}\frac1n\sup_x g_n(x)\leq\frac1\ell\int g_\ell\,d\mu,
 \]
-and the right side tends to zero as $\ell\to\infty$ because the largest exponent vanishes almost everywhere. Since
+and the right side tends to zero as $\ell\to\infty$ by the subadditive ergodic theorem, because the largest
+exponent vanishes almost everywhere. Since
 $\|Df^n(x)^{-1}\|\leq\|Df^n(x)\|^{d-1}$, the inverse satisfies the same bound, and
 $Df^{-n}(x)=Df^n(f^{-n}x)^{-1}$ covers negative times. This proves Corollary~\ref{cor:entropy}.
 
@@ -537,10 +597,11 @@ Let $\gamma=1/(8c_*)$. We claim that for all $s\geq0$ and $n\geq1$
 \end{equation}
 Let $N=\lfloor e^{\gamma s}\rfloor$, and let $s$ be so large that $\log(2+N)\leq s/(4c_*)$. Suppose first that
 $N\geq2n$. Among the $\lfloor N/n\rfloor$ consecutive blocks $[jn,(j+1)n]$ contained in $[0,N]$, let $J(x)$ be the
-number of those with $Q_{jn,(j+1)n}\geq s$. Keep these blocks and merge each maximal run of the remaining
-integers of $[0,N]$ into a single interval. This cuts $[0,N]$ into at most $2J+1$ intervals with common
-endpoints, so the left inequality of \eqref{eq:superadd} is applied at most $2J$ times, and the merged intervals
-contribute nonnegative amounts. Therefore
+number of those with $Q_{jn,(j+1)n}\geq s$. Keep these blocks, and call \emph{gaps} the closed intervals of
+positive length that lie between two consecutive kept blocks, between $0$ and the first kept block, or between
+the last kept block and $N$. The kept blocks and the gaps cut $[0,N]$ into at most $2J+1$ closed intervals with
+integer endpoints, each sharing an endpoint with the next, so the left inequality of \eqref{eq:superadd} is
+applied at most $2J$ times, and the gaps contribute nonnegative amounts. Therefore
 \[
 Q_N(x)\geq J(x)\big(s-2c_*\log(2+N)\big)\geq\tfrac12sJ(x).
 \]
@@ -616,8 +677,9 @@ transport maps the form at $f^{-j}y_i$ to the form at $f^{-j+1}y_i$, so a subseq
 under the transport, the two ends of the segment contributing an error $O(1/n_i)$. By lower semicontinuity
 $\int\tr\,d\nu\leq d\,e^{2\Lambda/d}$.
 
-For a flow, replace $\nu$ by its average under the transport by $DF_t$, $0\leq t\leq1$. Invariance under the
-time-one transport makes the average invariant under the whole flow, and its trace integral is finite because
+For a flow, let $A_t$ be $DF_t$ on $TM$ or $(DF_t)^{-*}$ on $T^*M$, according to the cocycle, so that $A_1=A$,
+and replace $\nu$ by its average under the transports $P\mapsto A_t^{-*}PA_t^{-1}$ covering $F_t$,
+$0\leq t\leq1$. Invariance under the time-one transport makes the average invariant under the whole flow, and its trace integral is finite because
 $DF_t$ and its inverse are bounded for $|t|\leq1$.
 
 The projection of $\nu$ to $M$ is an invariant probability measure, hence equal to $\mu$. Disintegrate $\nu$ over
@@ -682,6 +744,9 @@ Let $v$ be an eigenfunction, $v\circ F_t=\chi(t)v$ with $|\chi(t)|=1$. By ergodi
 normalize $|v|=1$. Each eigenspace has dimension one, since the quotient of two eigenfunctions with the same
 $\chi$ is invariant.
 
+For a flow, $\chi$ is a continuous character of $\R$, because the Koopman representation on $L^2(\mu)$ is
+strongly continuous, so $\chi(t)=e^{i\lambda t}$ with $\lambda$ real.
+
 \emph{Sobolev regularity.} Choose a smooth $h$ that is not orthogonal to $v$. The time averages of
 $\overline{\chi(t)}\,h\circ F_t$ converge in $L^2$ to a nonzero multiple of $v$ by the mean ergodic theorem. Their
 differentials are bounded pointwise by $C$ times time averages of $\|DF_t\|$, so they are uniformly integrable
@@ -696,11 +761,28 @@ invariant. It is weakly closed: approximating $v$ in $H^1$ by smooth functions a
 products, $d\beta=-i\,d\bar v\wedge dv$ as distributions, and the wedge product vanishes because
 $dv=i\beta v$ and $d\bar v=-i\beta\bar v$ are proportional. By the Hodge decomposition in $L^2$,
 $\beta=\eta+du$ with $\eta$ smooth and closed and $u\in H^1$ real. For a map, $d(u\circ f-u)=\eta-f^*\eta$ is
-smooth, so $u\circ f-u$ is smooth. For a flow with $\chi(t)=e^{i\lambda t}$, differentiating the eigenfunction
-equation gives $\beta(X)=\lambda$, so $Xu=\lambda-\eta(X)$ is smooth. In both cases $Lu$ is smooth with mean
-zero, and \eqref{eq:CR} gives a smooth $w$ with $Lw=Lu$. Then $u-w$ is invariant (for a flow, $X(u-w)=0$ in the
-sense of distributions, which gives invariance on differentiating $(u-w)\circ F_t$ in $t$), hence constant. So
-$\beta=\eta+dw$ is smooth, and the equation $dv=iv\beta$ shows, with local primitives of $\beta$, that $v$ is
+smooth, so $u\circ f-u$ is smooth.
+
+For a flow, derivatives along $X$ are taken in the weak sense. Since $\mu$ is invariant, $\int X(g\varphi)\,d\mu=0$ for smooth $g$ and $\varphi$, and by approximation
+\[
+-\int g\,X\varphi\,d\mu=\int dg(X)\,\varphi\,d\mu\qquad\text{for all }g\in W^{1,1}(M)\text{ and all smooth }\varphi ;
+\]
+that is, the distribution $Xg$ is the function $dg(X)$. For smooth $\varphi$, invariance of $\mu$ gives
+\[
+\int v\,(\varphi\circ F_{-t})\,d\mu=\int(v\circ F_t)\,\varphi\,d\mu=e^{i\lambda t}\int v\varphi\,d\mu .
+\]
+The difference quotients of $\varphi\circ F_{-t}$ at $t=0$ converge uniformly to $-X\varphi$, so differentiating
+at $t=0$ gives $-\int v\,X\varphi\,d\mu=i\lambda\int v\varphi\,d\mu$. Hence $dv(X)=i\lambda v$ almost everywhere,
+so $\beta(X)=-i\bar v\,dv(X)=\lambda$ and $du(X)=\lambda-\eta(X)$ almost everywhere. Thus $Xu$ is the smooth
+function $\lambda-\eta(X)$, and its integral with respect to $\mu$ is zero by the first displayed identity with
+$g=u$ and $\varphi=1$.
+
+In both cases $Lu$ is smooth with mean zero, and \eqref{eq:CR} gives a smooth $w$ with $Lw=Lu$. Then $u-w$ is
+invariant. For a flow this holds because $X(u-w)=0$ in the sense of distributions: for smooth $\varphi$,
+\[
+\frac{d}{dt}\int(u-w)\,(\varphi\circ F_{-t})\,d\mu=-\int(u-w)\,X(\varphi\circ F_{-t})\,d\mu=0,
+\]
+so $(u-w)\circ F_t=u-w$ almost everywhere for every $t$. By ergodicity $u-w$ is constant. So $\beta=\eta+dw$ is smooth, and the equation $dv=iv\beta$ shows, with local primitives of $\beta$, that $v$ is
 smooth.
 
 \subsection{Recovering the torus}
@@ -709,8 +791,9 @@ the generator. This defines a homomorphism from the group of such eigenfunctions
 consists of the constants. Indeed, if the class is zero then $v=e^{i\vartheta}$ with $\vartheta$ smooth and real
 on $M$, and $\vartheta\circ f-\vartheta$ (respectively $X\vartheta$) is a real constant; since $\vartheta$ is
 bounded the constant is zero, so $v$ is invariant and therefore constant. Let $\Gamma\subset H^1(M;\Z)$ be the
-image, a free abelian group of some rank $k$, choose eigenfunctions $v_1,\dots,v_k$ whose classes form a basis of
-$\Gamma$, and put
+image, a free abelian group of some rank $k$. Here $k\geq1$: if $\Gamma$ were trivial, every eigenfunction
+would be constant, and by pure point spectrum $L^2(\mu)$ would have dimension one, which is false on a manifold
+of positive dimension. Choose eigenfunctions $v_1,\dots,v_k$ whose classes form a basis of $\Gamma$, and put
 \[
 \Phi=(v_1,\dots,v_k):M\to\T^k.
 \]
@@ -733,8 +816,10 @@ measurable function of $\Phi$.
 
 If $k<d$, take a chart $V\times B$ of $M$ in which $\Phi(z,w)=z$, with $V\subset\T^k$ and $B\subset\R^{d-k}$
 balls, and write $\mu=\varrho(z,w)\,dz\,dw$ with $\varrho>0$ smooth. Put
-$g(z,w)=\varphi(z)\,\partial_{w_1}\zeta(w)/\varrho(z,w)$ with nonzero $\varphi\in C^\infty_c(V)$ and
-$\zeta\in C^\infty_c(B)$, extended by zero. For every bounded measurable $\psi$ on $\T^k$,
+$g(z,w)=\varphi(z)\,\partial_{w_1}\zeta(w)/\varrho(z,w)$ with $\varphi\in C^\infty_c(V)$ and
+$\zeta\in C^\infty_c(B)$, neither identically zero, extended by zero. Since $\zeta$ has compact support and
+$\zeta\not\equiv0$, also $\partial_{w_1}\zeta\not\equiv0$, so $g\neq0$. For every bounded measurable $\psi$ on
+$\T^k$,
 \[
 \int_M g\,(\psi\circ\Phi)\,d\mu=\int_V \psi\varphi\Big(\int_B\partial_{w_1}\zeta\,dw\Big)dz=0 .
 \]
@@ -774,7 +859,9 @@ Assume \eqref{eq:CR}. For both cocycles and all $n\geq1$,
 \end{proposition}
 
 \begin{proof}
-For $A=Df$ this follows from \eqref{eq:RQ}, invariance of $\mu$ and \eqref{eq:Alog}. For $A=(Df)^{-*}$ we have
+For a flow on the circle this was shown at the end of Section~\ref{sec:setting}. In the other cases the
+estimates of Section~\ref{sec:deriv} apply. For $A=Df$ the bound follows from \eqref{eq:RQ}, invariance of $\mu$
+and \eqref{eq:Alog}. For $A=(Df)^{-*}$ we have
 $B_j(y)B_j(y)^*=(\Phi_{n,n-j}\Phi_{n,n-j}^*)^{-1}$, so every eigenvalue of $W^A_n(y)$ is at most
 $\max_j\|\Phi_{n,n-j}^{-1}\|^2$. By \eqref{eq:Qlower} and \eqref{eq:mono},
 $\log\|\Phi_{n,n-j}^{-1}\|\leq Q_{n-j,n}\leq Q_n(x)$. Hence $R^A_n(f^nx)\leq d\,Q_n(x)$, and \eqref{eq:Alog}
@@ -784,7 +871,7 @@ applies again.
 \begin{remark}\label{rem:skew}
 The logarithm in Proposition~\ref{prop:log} cannot be removed by an argument that uses only the conclusions of
 Theorem~\ref{thm:endpoint}. Let $f(x,y)=(x+\alpha,y+x)$ on $\T^2$ with $\alpha$ irrational. This map preserves
-Lebesgue measure and is uniquely ergodic, and it is not cohomology free: the orbit sums of $e^{2\pi iy}$ over $n$
+Lebesgue measure and is uniquely ergodic \cite{Fu}, and it is not cohomology free: the orbit sums of $e^{2\pi iy}$ over $n$
 steps have $L^2$ norm $\sqrt n$. It satisfies \eqref{eq:sep} with $a_1=1$ and \eqref{eq:Lp} for every $p$. Indeed, if
 two points differ by $(\delta_1,\delta_2)$, their images under $f^t$ differ by $(\delta_1,\delta_2+t\delta_1)$
 modulo $\Z^2$; when $|\delta_1|<1/(4T)$ the distance at time $t\leq T$ is at most $(1+T)E_T$, and otherwise
@@ -794,168 +881,723 @@ $E_T\geq1/(4T)$. For both cocycles $\det W^A_n=n^2/12+n/6+1$, so $R^A_n=\log n+O
 
 \section{Flows on four-manifolds}\label{sec:dim4}
 
-We prove Theorem~\ref{thm:dim4} and Corollary~\ref{cor:dim4}, and then study the return map that appears when
-the first Betti number is one.
+We first construct a section in any prescribed primitive integral class.
+The first Betti number determines the dimension of the fixed space of the
+return map on first cohomology. When this fixed space is a line, a second circle
+coordinate gives a surface bundle on the section. We use the resulting
+action on fibre cohomology to construct an invariant transverse field.
 
 \subsection{Suspensions}
-For a diffeomorphism $G$ of a closed connected manifold $S$ let
+For a diffeomorphism $G$ of a closed connected manifold $S$ put
 \[
-M_G=S\times\R\,/\,(x,s+1)\sim(Gx,s)
+ M_G=(S\times\R)/\big((x,s+1)\sim(Gx,s)\big),\qquad
+ \sigma[x,s]=s\pmod1.
 \]
-be its mapping torus, with the suspension flow $F_t[x,s]=[x,s+t]$ generated by $\partial_s$. The image of
-$S\times\{0\}$ is a section with return time one and return map $G$.
+The suspension flow $[x,s]\mapsto[x,s+t]$ has generator $\partial_s$ and
+first return $G$ at time one to $\sigma^{-1}(0)$.
 
 \begin{lemma}\label{lem:susp}
-The suspension flow on $M_G$ is cohomology free if and only if $G$ is cohomology free.
+The suspension flow on $M_G$ is cohomology free if and only if $G$ is
+cohomology free.
 \end{lemma}
-
 \begin{proof}
-Suppose the flow is cohomology free and let $g\in C^\infty(S)$. Choose $\psi\in C^\infty_c((0,1))$ with integral
-one and let $h[x,s]=g(x)\psi(s)$ for $0\leq s<1$; this is smooth on $M_G$ because it vanishes near the section.
-Solve $\partial_su=h-c$. Integrating along the orbit of $[x,0]$ over one unit of time,
-$u[Gx,0]-u[x,0]=g(x)-c$. So $g=c+v\circ G-v$ with $v(x)=u[x,0]$.
+Given $g\in C^\infty(S)$, choose $\psi\in C_c^\infty((0,1))$ of integral
+one. Put $h[x,s]=g(x)\psi(s)$ for $0\le s<1$. This is smooth since it
+vanishes near the seam. If $h=c+\partial_su$, integration from zero to one
+gives $g(x)=c+u[Gx,0]-u[x,0]$.
 
-Conversely, suppose $G$ is cohomology free and let $h\in C^\infty(M_G)$, with lift $\tilde h$ to $S\times\R$, so
-that $\tilde h(x,s+1)=\tilde h(Gx,s)$. Let $g(x)=\int_0^1\tilde h(x,s)\,ds$ and write $g=c+v\circ G-v$ with $v$
-smooth. Define on $S\times\R$
+Conversely, let $\widetilde h$ lift $h\in C^\infty(M_G)$ to $S\times\R$.
+Using \eqref{eq:CR} for $G$, write
+$\int_0^1\widetilde h(x,r)\,dr=c+v(Gx)-v(x)$. Put
 \[
-\tilde u(x,s)=v(x)+\int_0^s\big(\tilde h(x,\sigma)-c\big)\,d\sigma .
+ \widetilde u(x,s)=v(x)+\int_0^s(\widetilde h(x,r)-c)\,dr.
 \]
-Then $\tilde u(x,s+1)=v(x)+g(x)-c+\int_0^s(\tilde h(Gx,\sigma)-c)\,d\sigma=\tilde u(Gx,s)$, so $\tilde u$ descends
-to a smooth function $u$ on $M_G$ with $\partial_su=h-c$.
+Splitting the integral at one and using
+$\widetilde h(x,r+1)=\widetilde h(Gx,r)$ gives
+$\widetilde u(x,s+1)=\widetilde u(Gx,s)$ for all real $s$.
+Thus $\widetilde u$ descends smoothly and $h=c+\partial_su$.
 \end{proof}
 
-\subsection{The case of first Betti number one}
-The following is the case $b_1=1$ of the fibration theorem of \cite{RH}, together with the properties of the
-return map. We include the short proof.
-
+\subsection{A section in each primitive class}
 \begin{proposition}\label{prop:reduction}
-Let $X$ be a cohomology-free vector field on a closed connected oriented manifold $M$ with $b_1(M)=1$. After $X$
-is multiplied by a positive constant, there are a closed connected oriented hypersurface $S\subset M$ transverse
-to $X$ and an orientation-preserving cohomology-free diffeomorphism $F$ of $S$ such that $M$ with the flow of
-$X$ is smoothly conjugate to $M_F$ with the suspension flow. Moreover $F$ satisfies \eqref{eq:H}.
+Let $X$ be cohomology free on a closed connected oriented manifold $M$ of
+dimension at least two with $b_1(M)\ge1$. For every primitive $a\in H^1(M;\Z)$ there is a
+smooth submersion $\theta:M\to\R/\Z$ with $[d\theta]=a$ and
+$d\theta(X)=c\ne0$ constant. The fibre $S=\theta^{-1}(0)$ is connected.
+The first return $F$ at time $1/|c|$ is orientation preserving and
+cohomology free, and $X/|c|$ is smoothly conjugate to the unit suspension
+of $F$. In particular
+\begin{equation*}\label{eq:W}
+ b_1(M)=1+\dim\ker(F^*-I\mid H^1(S;\R)). \tag{W}
+\end{equation*}
 \end{proposition}
 
 \begin{proof}
-Let $\eta$ be a closed one-form whose class generates the image of $H^1(M;\Z)$ in $H^1(M;\R)\cong\R$. By
-\eqref{eq:CR}, $\eta(X)=c+Xu$ with $u$ smooth, so $\eta'=\eta-du$ is closed, cohomologous to $\eta$, and
-$\eta'(X)=c$. Since $\eta'$ has integral periods, $\eta'=d\theta$ for a smooth map $\theta:M\to\R/\Z$. If $c=0$,
-then $\theta$ is constant on orbits, hence constant by minimality, and $\eta'=0$, which contradicts
-$[\eta']\neq0$. Replacing $\eta$ by $-\eta$ if necessary and multiplying $X$ by $1/c$, we may assume $c=1$. A
-constant change of time does not affect \eqref{eq:CR}.
+Choose a smooth closed one-form $\eta$ representing $a$.
+Write $\eta(X)=c+Xu$ by \eqref{eq:CR}. Integrating $\eta-du$ from a fixed
+point modulo $\Z$ defines a smooth circle map $\theta$, since its periods
+are integral. Then $d\theta=\eta-du$ and $\theta(F_t x)=\theta(x)+ct$.
+If $c=0$, minimality would make $\theta$ constant, contrary to $a\ne0$.
+Thus $\theta$ is a submersion, and a single orbit projects onto the circle.
 
-Now $\theta(F_tx)=\theta(x)+t$, so $\theta$ is a submersion, hence a fibre bundle over the circle, and $X$ is
-transverse to the fibres. Let $S=\theta^{-1}(0)$. Because the class of $\eta'$ is primitive, the map induced by
-$\theta$ on fundamental groups is onto, and the exact homotopy sequence of the bundle shows that $S$ is
-connected. It is oriented by $X$ and the orientation of $M$. The time-one map $F_1$ preserves $S$; let
-$F=F_1|_S$. It preserves the orientation of $S$ because $F_1$ preserves that of $M$ and maps $X$ to $X$. The map
-$(x,s)\mapsto F_sx$ from $S\times\R$ to $M$ is a local diffeomorphism onto $M$, and two points $(x,s)$, $(x',s')$
-have the same image exactly when $s'-s=j\in\Z$ and $x=F^jx'$. So it induces a diffeomorphism $M_F\to M$ carrying
-$\partial_s$ to $X$. By Lemma~\ref{lem:susp}, $F$ is cohomology free.
+Set $Y=X/|c|$, $\epsilon=\operatorname{sgn}(c)$ and $\Phi_s=F_{s/|c|}$.
+This preserves the chosen class and the direction of time.
+We have $\theta(\Phi_sx)=\theta(x)+\epsilon s$, so the positive return
+times to $S$ in the new units are precisely the positive integers. Put
+$F=\Phi_1|_S$, with inverse $\Phi_{-1}|_S$. Orient $S$ with positive
+normal $\epsilon Y$ first, so that the coorientation is given by
+increasing $\theta$. Its Poincar\'e dual is $a$, as is seen by counting
+the signed crossings of a transverse loop, which give its $\theta$-degree.
+Using $Y$ itself as positive normal instead gives the class $\epsilon a$.
+The flow preserves $Y$ and the ambient orientation, so $F$ preserves
+either orientation of $S$.
 
-Finally, the Wang exact sequence of the mapping torus,
+The map $(x,s)\mapsto\Phi_s x$ on $S\times\R$ is a local diffeomorphism
+by transversality. It is onto since for $z\in M$ one can choose
+$\epsilon s=\theta(z)\pmod1$ and take $x=\Phi_{-s}z$. Two images coincide
+exactly when $s'-s=j\in\Z$ and $x=F^j x'$, by applying $\theta$ and then
+the flow law. This gives a diffeomorphism $M_F\to M$ taking $\partial_s$
+to $Y$, with $\theta=\epsilon\sigma$ in these coordinates.
+
+Here primitive means nonzero and indivisible in the integral lattice.
+Under $H^1(M;\Z)=\operatorname{Hom}(\pi_1 M,\Z)$ the image of
+$a:\pi_1(M)\to\Z$ is all of $\Z$, since a proper nonzero
+image $k\Z$ would make $a/k$ integral. For any $x\in S$ take a loop
+$\gamma$ based at $x$ with $\theta$-degree $\epsilon$, and lift
+$\theta\circ\gamma$ to a real path $r$ from $0$ to $\epsilon$.
+The path $\Phi_{-\epsilon r(t)}\gamma(t)$ in $S$ joins $x$ to $F^{-1}x$.
+Hence $F$ preserves every component. Their mapping tori are disjoint open
+sets partitioning the connected manifold $M$, so $S$ is connected.
+As $Y C^\infty(M)=X C^\infty(M)$, Lemma~\ref{lem:susp} gives
+\eqref{eq:CR} for $F$.
+
+For $K=\Z$ or $\R$, inclusion $i:S\to M_F$ gives the exact sequence
 \[
-H^0(S;\R)\xrightarrow{F^*-I}H^0(S;\R)\longrightarrow H^1(M_F;\R)\longrightarrow H^1(S;\R)\xrightarrow{F^*-I}H^1(S;\R),
+ 0\longrightarrow K[d\sigma]\longrightarrow H^1(M_F;K)
+ \xrightarrow{i^*}\ker(F^*-I\mid H^1(S;K))\longrightarrow0 .
 \]
-gives $b_1(M)=1+\dim\ker\big(F^*-I\mid H^1(S;\R)\big)$, and $b_1(M)=1$ is \eqref{eq:H}.
+Indeed, the cyclic cover $S\times\R$ identifies $\ker\sigma_*$ on
+fundamental groups with $\pi_1(S)$. Choose a loop $t$ of degree one by
+flowing up one unit and joining $Fx$ to $x$ in $S$. Every element is
+uniquely $h t^j$ with $h\in\pi_1(S)$. Conjugation by $t$ acts on fibre
+characters by the monodromy or its inverse, which have the same fixed
+space, as is seen from the deck map $(x,s)\mapsto(Fx,s-1)$.
+Thus an additive character $\ell:\pi_1(S)\to K$ extends precisely when
+it is fixed, in which case $h t^j\mapsto\ell(h)+jb$ defines all extensions
+for $b\in K$. This proves exactness and hence \eqref{eq:W}.
 \end{proof}
 
-\subsection{Proof of Theorem~\ref{thm:dim4} and Corollary~\ref{cor:dim4}}
+\subsection{The second coordinate}
+Suppose $\dim M=4$ and $b_1(M)=2$. Keep $\epsilon=\operatorname{sgn}(c)$.
+Complete $a$ to an integral basis $(a,b)$ and use the
+construction above to obtain $\theta_b$ with $d\theta_b(X)=c_b$.
+On the three-dimensional section we have
+\[
+ p=\theta_b|_S,\qquad p\circ F=p+\rho\pmod1,\qquad \rho=c_b/|c|.
+\]
+If $q\rho=m$ for integers $q\ne0,m$, the circle map
+$q\theta_b-m\epsilon\theta$ would be constant along the flow, contradicting
+$qb-m\epsilon a\ne0$ by minimality. Thus $\rho$ is irrational. The integral
+exact sequence shows that $[dp]$ generates the fixed subgroup. It is
+primitive in $H^1(S;\Z)$, since $kz$ fixed for $k\ne0$ implies $z$ fixed
+by torsion-freeness. The zero set of $dp$ is closed and $F$-invariant,
+hence empty by minimality and $[dp]\ne0$. Thus $p$ is a submersion, onto by compactness and openness.
+Its fibres are connected. Indeed $p$ is a proper submersion, hence a fibration by Ehresmann's theorem, so it factors
+through the $k$-fold cover of the circle whose points are the components
+of the fibres; then $[dp]$ is $k$ times an integral class, and
+primitivity gives $k=1$.
+
+Write $\mu$ for the invariant probability of $F$.
+In fact $\rho$ is Diophantine. For $0\ne q\in\Z$ let $e_q=e^{2\pi iqp}$.
+Invariance gives $\mu(e_q)=0$ since $e^{2\pi iq\rho}\ne1$. Applying
+\eqref{eq:loss} to the real and imaginary parts of $e_q$ gives
+\[
+ |e^{2\pi iq\rho}-1|^{-1}
+ \le \left\|\frac{e_q}{e^{2\pi iq\rho}-1}\right\|_{C^1}
+ \le C\|e_q\|_{C^r}\le C'|q|^r,
+\]
+where the fraction is the mean-zero solution and the last bound follows
+by differentiating. Since $|e^{2\pi it}-1|\le2\pi\dist(t,\Z)$, this gives
+$\dist(q\rho,\Z)\ge(2\pi C')^{-1}|q|^{-r}$.
+The map $(\theta,\theta_b)$ has rank two on $S$ since $dp$ never
+vanishes, and everywhere by flow equivariance since every orbit meets $S$.
+Under this map the section is the inverse image of the circle
+$\{0\}\times\T$. The base orbit returns to this circle with second
+coordinate advanced by $\rho$, and never returns to its starting point.
+In particular, absence of a return to a point on the base does not
+prevent a first return to the three-dimensional section.
+
+\subsection{At least two fixed classes}
+We give a direct proof of the large Betti number case from
+\eqref{eq:loss} and the circle factors. The flow conclusion also
+follows from \cite{FoA,Sa}.
+
+\begin{lemma}\label{lem:twofixed}
+Let $G$ be an orientation-preserving cohomology-free diffeomorphism of a
+closed connected oriented three-manifold $S$. If
+$\dim\ker(G^*-I\mid H^1(S;\R))\ge2$, then $G$ is smoothly conjugate to
+a Diophantine translation of $\T^3$.
+\end{lemma}
+\begin{proof}
+The real kernel of an integral matrix is spanned over $\R$ by integral vectors,
+by rational elimination. Choose two independent fixed integral classes.
+For each choose a smooth circle representative $p_0$. The circle
+difference $p_0\circ G-p_0$ has zero class and so lifts to a real smooth
+function $h$. Write $h=\rho+u\circ G-u$ by \eqref{eq:CR}. Then
+$p_0-u$ represents the same class and transforms by addition of $\rho$.
+Together the two maps give $p=(p_1,p_2)$ with $p\circ G=p+\rho$ for a
+vector $\rho\in\R^2$. No nonzero $m\in\Z^2$ has $m\cdot\rho\in\Z$, since
+then $m\cdot p$ would be constant by minimality. Thus invariance kills
+every nonconstant Fourier coefficient of $p_*\mu$. It equals Haar measure,
+so $p$ is onto by compactness. By Sard's theorem $p$ has a regular value,
+and it has a preimage because $p$ is onto, so the maximal rank of $dp$ is
+two. The locus where this rank is attained is open, nonempty and
+invariant, hence all of $S$.
+
+View $\mu$ as a volume form and put $\iota_{V_0}\mu=dp_1\wedge dp_2$.
+The field $V_0$ is vertical, nowhere zero and $G$-invariant. It preserves
+$\mu$ since the two-form is closed. Each fibre component is a circle, so a
+chosen point has a least positive period. For each time the fixed set of
+the flow is closed and $G$-invariant, hence empty or all of $S$.
+The least period is therefore common. Multiply $V_0$ by this period to
+obtain a field $V$ whose flow $R_t$ has least period one.
+
+Lift each coordinate field of $\T^2$ by a smooth horizontal complement to
+$\ker dp$ and average the lift under $R_t$ over a period. The resulting
+lift $Y$ commutes with $V$. Since $G$ covers a translation,
+\[
+ DG_xY(x)=Y(Gx)+g(x)V(Gx)
+\]
+for some smooth $g$, invariant under $R_t$ since $G$ commutes with $R_t$.
+Write $g=c+u\circ G-u$ and average $u$ under $R_t$, which preserves the
+equation. Replacing $Y$ by $Y+uV$ retains commutation and changes $g$ to
+$g+u-u\circ G=c$.
+
+Suppose $c\ne0$ and let $\Psi_s$ be the corrected lift's flow. Since
+$(G^j)_*Y=Y+jcV$, we have $G^j\Psi_s=R_{jcs}\Psi_sG^j$.
+Choose a nonzero smooth complex $h$ with $h\circ R_t=e^{2\pi it}h$.
+Indeed, take $h(x)=\int_0^1 e^{-2\pi it}k(R_t x)\,dt$ for a nonnegative
+bump $k$ positive at a chosen point and supported away from the compact
+arc of its orbit with $1/8\le t\le7/8$. The real part of $h$ is positive
+at the chosen point, and a change of variable gives the character law.
+As $R_t$ preserves $\mu$ and commutes with $\Psi_s$, each $h\circ\Psi_s$
+has mean zero. For $0\le s\le L=1/|c|$ the $C^r$ norms of this smooth
+family are uniformly bounded. By \eqref{eq:loss} and telescoping, all its
+orbit sums are bounded by $B=2C\sup_{0\le s\le L}\|h\circ\Psi_s\|_{C^r}$,
+enlarging $C$ for complex functions. Starting at $\Psi_{-s}x$ gives
+\[
+ \left|\sum_{j=0}^{n-1}e^{-2\pi ijcs}h(G^jx)\right|\le B.
+\]
+The exponentials are orthonormal for $ds/L$ on $[0,L]$ since $cL=\pm1$.
+Squaring and integrating in $s$ gives $\sum_{j=0}^{n-1}|h(G^jx)|^2\le B^2$.
+Integrating in $x$ gives $n\|h\|_2^2\le B^2$ for every $n$, impossible
+since $\mu$ has full support.
+
+Thus the two corrected lifts and $V$ give a smooth invariant frame.
+Make it orthonormal, so $G$ is an isometry. For any continuous map $H$
+commuting with $G$, the function $x\mapsto\dist(G^n x,Hx)$ is continuous
+and $G$-invariant, hence constant. By density, choose integers $n_j$ with
+$G^{n_j}x_0\to Hx_0$ at one point. The constant distance then tends to
+zero uniformly. Consequently $H$ commutes with every continuous map
+commuting with $G$, by passing to the limit from $G^{n_j}$.
+
+In particular the three complete frame flows commute. Their $\R^3$
+action has open orbits by the inverse function theorem and the frame
+property, hence one orbit by connectedness. The orbit map at $x_0$
+has discrete closed stabilizer $\Lambda$ and induces a bijective local
+diffeomorphism $\R^3/\Lambda\to S$. Compactness makes $\Lambda$ a
+full lattice. Indeed, a proper real span would give a surjection from
+the quotient onto $\R$ by a linear functional. Three independent
+elements generate a subgroup of finite index since their compact
+fundamental parallelepiped meets $\Lambda$ in a finite set. Thus
+$\Lambda$ is free abelian of rank three, and an integral basis is a
+real basis. In these torus coordinates $G$ is translation by the image
+$\alpha$ of $Gx_0$ since it commutes with the action. For $0\ne m\in\Z^3$,
+minimality gives $e^{2\pi i m\cdot\alpha}\ne1$. As for the second
+coordinate above, applying \eqref{eq:loss} to the pulled-back character
+gives $|e^{2\pi i m\cdot\alpha}-1|^{-1}\le C|m|^r$, whence
+$\dist(m\cdot\alpha,\Z)\ge(2\pi C)^{-1}|m|^{-r}$.
+\end{proof}
+
+\subsection{The action on cohomology}
+\begin{proposition}\label{prop:roots}
+For a cohomology-free diffeomorphism $G$ of a closed connected manifold $S$,
+all eigenvalues of $G^*$ on $H^j(S;\R)$ are roots of unity, for every $j$.
+On $H^1(S;\R)$ the eigenvalue one, if present, is semisimple.
+\end{proposition}
+\begin{proof}
+Represent a basis in degree $j$ by smooth closed forms and pair against
+a dual basis of smooth real cycles. The entries of $(G^n)^*$ are bounded
+by $C\sup_x\|DG^n(x)\|^j$ by the exterior-power norm bound and the fixed
+volumes of the finitely many simplices. By Corollary~\ref{cor:entropy} this
+is $e^{o(|n|)}$ for both signs of $n$. An eigenvalue and its reciprocal
+therefore both have modulus at most one. We recall the short argument for
+Kronecker's conclusion \cite{Kr}. The action preserves the integral
+lattice modulo torsion, so the characteristic polynomials of its positive
+powers are monic integral polynomials whose coefficients are bounded by
+the corresponding binomial coefficients. Only finitely many occur.
+Each eigenvalue thus has finitely many powers and is a root of unity.
+
+Write $D=G^*-I$ on $H^1$. If $\ker D^2\ne\ker D$, rational elimination
+and clearing denominators give integral $w,z$ with $Dw=z\ne0$ and $Dz=0$.
+As in Lemma~\ref{lem:twofixed}, represent $z$ by $p$ with
+$p\circ G=p+\rho$. Here $\rho$ is irrational, since otherwise a nonzero
+multiple of $p$ would be invariant and constant despite its nonzero class.
+For a circle representative $q_0$ of $w$, the map $q_0\circ G-q_0-p$
+lifts to a smooth real function since its class vanishes. Writing this lift
+as $\beta+u\circ G-u$ gives $q=q_0-u$ with $q\circ G=q+p+\beta$.
+For $v=e^{2\pi iq}$ we obtain
+\[
+ v\circ G^j=v\exp\big(2\pi i(jp+j\beta+\tbinom j2\rho)\big),\qquad j\ge0.
+\]
+For $j\ne k$ the integral of $e^{2\pi i(j-k)p}$ vanishes, since invariance
+multiplies it by $e^{2\pi i(j-k)\rho}\ne1$. Thus the iterates of $v$ are
+orthonormal and $\|S_nv\|_2=\sqrt n$. Writing $v=c+u\circ G-u$ by
+\eqref{eq:CR} on both parts gives $n|c|\le\|S_nv\|_2=\sqrt n$ by
+integration. Hence $c=0$ and $\sqrt n\le2\|u\|_\infty$ for all $n$,
+a contradiction. Thus $\ker D^2=\ker D$.
+\end{proof}
+
+\subsection{Excluding one fixed class}\label{sec:onefixed}
+
+\begin{proposition}\label{prop:onefixed}
+There is no orientation-preserving cohomology-free diffeomorphism $F$
+of a closed connected oriented three-manifold $S$ with
+$\dim\ker(F^*-I\mid H^1(S;\R))=1$.
+\end{proposition}
+
+Suppose such an $F$ exists. Suspend it using Lemma~\ref{lem:susp}; the
+suspension is oriented, since $F$ preserves orientation.
+By \eqref{eq:W} the suspension has first Betti number two. In the
+construction of the second coordinate take the suspension coordinate
+itself as $\theta$, so the section is $S$ and the return is the given
+$F$. As there, we obtain a submersion $p:S\to\T$ with $[dp]$ primitive
+in $H^1(S;\Z)$ and connected surface fibres,
+$p\circ F=p+\rho$ for a Diophantine $\rho$, and
+\[
+ \ker(F^*-I\mid H^1(S;\R))=\R[dp].
+\]
+We shall construct a smooth field $Z$ with $dp(Z)=1$ and $F_*Z=Z$.
+Its flow reduces the problem to two commuting diffeomorphisms of a
+single surface.
+
+\subsubsection*{The two actions on fibre cohomology}
+Put $V=\ker dp$, $\Sigma=p^{-1}(0)$ and $E=H^1(\Sigma;\R)$.
+Choose a smooth field $e$ with $dp(e)=1$, and write $\chi_t$ for its
+flow. Put
+\[
+ i_t=\chi_t|_\Sigma,\qquad \varphi=i_1,\qquad
+ G_t=\chi_{-(t+\rho)}\circ F\circ i_t:\Sigma\longrightarrow\Sigma .
+\]
+Thus $i_{t+1}=i_t\varphi$ and $Fi_t=i_{t+\rho}G_t$.
+Since the $G_t$ are isotopic diffeomorphisms of $\Sigma$, their action on
+$E$ is constant.
+Write $A=\varphi^*$ and $B=G_0^*$ on $E$. These commute since
+$G_{t+1}=\varphi^{-1}G_t\varphi$. Here $i_t^*$ trivializes fibre
+cohomology on the real cover. A vertical form $\beta$ with classes
+$b(t)=[i_t^*\beta]$ satisfies
+\[
+ b(t+1)=A b(t),\qquad [i_t^*(F^*\beta)]=B b(t+\rho)
+\]
+whenever it is closed on the fibres. In particular, changing the lift of
+$\rho$ to $\rho+q$, $q\in\Z$, changes $B$ to $BA^{-q}$ and leaves the
+second expression unchanged.
+
+\begin{lemma}\label{lem:fibreclasses}
+The actions $A,B$ have no common nonzero fixed vector, and all their
+eigenvalues are roots of unity.
+\end{lemma}
+\begin{proof}
+The maps $i_t$ identify $S$ with the mapping torus of $\varphi$.
+The restriction sequence proved in Proposition~\ref{prop:reduction}
+holds for every connected mapping torus with connected fibre, since its
+proof uses only the cyclic cover. Hence any
+$z$ fixed by $A$ extends to $w\in H^1(S;\R)$ with $i_0^*w=z$.
+If also $Bz=z$, then
+\[
+ i_0^*F^*w=G_0^*i_\rho^*w=Bz=z
+\]
+since $i_\rho$ is homotopic to $i_0$. Thus $(F^*-I)w\in\R[dp]$,
+so $(F^*-I)^2w=0$. The semisimplicity argument in Proposition~\ref{prop:roots},
+which uses only \eqref{eq:CR} and minimality, gives
+$w\in\ker(F^*-I)=\R[dp]$, whence $z=0$.
+
+For $n\in\Z$ put $k_n=\lfloor n\rho\rfloor$ and $s_n=n\rho-k_n$.
+The map $D_n=\chi_{-s_n}F^ni_0$ of $\Sigma$ has
+$D_n^*=B^n A^{k_n}$. Indeed, on the real cover a forward step from
+$t$ uses $G_t$ and a backward step uses $G_{t-\rho}^{-1}$. Writing
+$F^ni_0=i_{n\rho}H_n$ gives $H_n^*=B^n$ for either sign of $n$.
+Since $i_{n\rho}=i_{s_n}\varphi^{k_n}$, we have
+$D_n=\varphi^{k_n}H_n$, which gives the stated order of pullback.
+
+For the spectral assertion it suffices to bound $D_n^*$ subexponentially.
+This follows from Corollary~\ref{cor:entropy} by bounding periods as in
+Proposition~\ref{prop:roots}, since $D\chi_{-s_n}$ is uniformly bounded.
+Here is a direct proof from \eqref{eq:pair} that makes the exclusion
+independent of derivative growth estimates.
+
+For $n\ge2$ let $\Delta_n=\min_{1\le m<n}\dist(m\rho,\Z)$.
+We prove
+\[
+                  \|D_n^*\|\le K\Delta_n^{-3r}.
+\]
+This gives $O(n^{3r^2})$ since $\Delta_n\ge c n^{-r}$ by the circle
+estimate above. Give $\Sigma$ a smooth metric. The one-step maps
+$T_j=D_{j+1}D_j^{-1}=\chi_{-s_{j+1}}F i_{s_j}$ have a common Lipschitz
+bound $K_0\ge1$ by compactness of the time range. Choose $\delta>0$
+with $K_0\delta$ below the injectivity radius of $\Sigma$.
+For $0\le s\le1$ and $\dist_\Sigma(z,z')\ge\delta$ some member $h$
+of a fixed finite family of smooth functions on $S$ satisfies
+$|h(i_s z)-h(i_s z')|>1$. Indeed, for each such triple choose a bump
+with difference two, then take a finite subcover by compactness.
+
+For $0\le j<n$ multiply each $h$ by a smooth cutoff pulled back by $p$,
+equal to one at $s_j$ and supported within $\Delta_n/3$ of $s_j$.
+Scaling a fixed bump gives a $C^r$ norm at most $K_1\Delta_n^{-r}$ for
+the product. Its sum over the first $n$ iterates of $i_0 z$ equals
+$h(i_{s_j}D_j z)$ since distinct base visits are at least $\Delta_n$
+apart. By \eqref{eq:pair} and the uniform Lipschitz bounds on $i_s$,
+\[
+ |h(i_{s_j}D_j z)-h(i_{s_j}D_j z')|
+ \le K_2\Delta_n^{-r}
+ \big(\dist_\Sigma(z,z')+\dist_\Sigma(D_nz,D_nz')\big).
+\]
+Thus when the parenthesis is at most $\varepsilon=c_0\Delta_n^r$,
+with $0<c_0<\min(\delta,1/K_2)$, the points $D_j z,D_j z'$ are within
+$\delta$ for $0\le j<n$ by the finite family, and at $j=n$ directly.
+
+Fix a smooth loop $\gamma:[0,1]\to\Sigma$ and a smooth closed one-form
+$\eta$ on $\Sigma$. Split the parameter interval into
+$O(\varepsilon^{-1})$ intervals of arc length at most $\varepsilon/2$
+using bounded speed. Intersect these with the inverse images under
+$D_n\gamma$ of $O(\varepsilon^{-2})$ sets of diameter at most
+$\varepsilon/2$ covering the surface, obtained by grids in finitely
+many charts. For $s<t$ in the same intersection the endpoints of
+$D_j\gamma|_{[s,t]}$ are within $\delta$ through time $n$. Each arc is
+homotopic relative to its endpoints to its short minimizing geodesic.
+This holds initially by the length bound. Apply $T_j$ to this homotopy.
+The image of the short geodesic has length less than $K_0\delta$.
+That image and the new short geodesic lie in a contractible normal
+ball about their common start, giving the induction.
+
+Thus $u(t)=\int_{\gamma|_{[0,t]}}D_n^*\eta$ oscillates by at most
+$\delta\|\eta\|_\infty$ on each intersection by homotopy invariance.
+Even if the intersections are disconnected, $u([0,1])$ is an interval
+covered by $O(\varepsilon^{-3})$ intervals of this length. It follows
+that $|\int_\gamma D_n^*\eta|=|u(1)-u(0)|\le
+K_\gamma\|\eta\|_\infty\Delta_n^{-3r}$.
+Testing a basis of forms on loops spanning first homology proves the bound.
+
+If $E=0$ the spectral assertion is empty. Otherwise triangularize
+$A,B$ simultaneously over $\C$, by choosing a $B$-eigenvector
+in an $A$-eigenspace and inducting on the quotient. For each diagonal
+pair $(a,b)$, $|a^{k_n}b^n|\le\|D_n^*\|$. Take logarithms, divide by $n$
+and let $n\to+\infty$. Then $\log|b|+\rho\log|a|\le0$. Summing these rates
+with multiplicity gives zero since $|\det A|=|\det B|=1$. Hence each
+rate is zero, so $|a^{k_n}b^n|=|a|^{-s_n}$ is bounded.
+The characteristic polynomials of $B^n A^{k_n}$ have integer coefficients
+since both actions preserve the integral lattice. Their coefficients are
+bounded by the elementary symmetric function bounds on these diagonal
+entries. Thus only finitely many roots occur. For each pair, some value
+of $a^{k_n}b^n$ repeats at infinitely many positive $n$. The corresponding
+points $(k_n,n)$ cannot be collinear, since a line through two such points
+has rational slope in $k$ as a function of $n$, whereas $k_n/n\to\rho$
+is irrational. Two independent differences $(u,v),(u',v')$ give
+$a^u b^v=a^{u'}b^{v'}=1$. Hence both $a$ and $b$ raised to the nonzero
+power $uv'-u'v$ equal one.
+\end{proof}
+
+\subsubsection*{Solving the equation on fibre cohomology}
+\begin{lemma}\label{lem:fibreequation}
+For any smooth $f:\R\to E$ with $f(t+1)=A f(t)$ there is a unique smooth
+$b:\R\to E$ satisfying
+\[
+ b(t+1)=A b(t),\qquad b(t)-B b(t+\rho)=f(t).
+\]
+\end{lemma}
+\begin{proof}
+We prove this for every pair of commuting complex matrices with the
+properties of Lemma~\ref{lem:fibreclasses}. Complexification preserves
+the absence of a common nonzero fixed vector by taking real and
+imaginary parts. Uniqueness then gives a real solution for real data.
+
+First consider a line, with $A=a$, $B=c$. Take $N\ge1$ with
+$a^N=c^N=1$. Since $(a,c)\ne(1,1)$, at least one multiplier is
+nontrivial. Both data and unknown are $N$-periodic, and translating by
+one shows that only frequencies $k/N$ with $e^{2\pi i k/N}=a$ are
+allowed. On these frequencies the equation is
+\[
+   (1-c e^{2\pi i k\rho/N})\widehat b_k=\widehat f_k.
+\]
+The constant mode is allowed only for $a=1$, in which case $1-c\ne0$.
+For $k\ne0$ put $z=c e^{2\pi i k\rho/N}$. As $|z|=1$, the geometric
+sum gives $|1-z^N|\le N|1-z|$. Thus
+\[
+ |1-z|\ge N^{-1}|1-e^{2\pi i k\rho}|
+ \ge (4/N)\dist(k\rho,\Z)\ge c_*|k|^{-r}
+\]
+for some $c_*>0$, using $\sin(\pi x)\ge2x$ for $0\le x\le1/2$ and
+the Diophantine bound. Divide on the allowed frequencies and set the
+other coefficients to zero. For derivative order $j$, the input decay
+$O((1+|k|)^{-r-j-2})$ gives absolute uniform convergence of the
+differentiated series. This gives the unique smooth solution on a line.
+
+Now induct on dimension, the zero space being immediate. Choose a
+common eigenline $D=\C v$ by restricting $B$ to an $A$-eigenspace,
+and denote its multipliers by $a,c$. The induced maps on the quotient
+still have roots of unity as eigenvalues. They have no common nonzero
+fixed vector. Indeed a lift $w$ of a common fixed vector satisfies
+$(A-I)w=xv$ and $(B-I)w=yv$. Commutation gives $(c-1)x=(a-1)y$.
+Since $(a,c)\ne(1,1)$, we have $(x,y)=s(a-1,c-1)$ for some $s$.
+Then $w-sv$ is fixed upstairs and hence zero.
+
+Solve on the quotient by induction, obtaining $\bar b$. To lift the
+solution with the right transition law, take a linear section $J$ of
+the quotient projection and $\chi\in C_c^\infty(\R)$ with
+$\sum_{m\in\Z}\chi(t-m)=1$, obtained by dividing a nonnegative bump
+positive on $[0,1]$ by the sum of its translates. Put
+\[
+       b_0(t)=\sum_{m\in\Z}\chi(t-m)A^m J\bar b(t-m).
+\]
+This locally finite sum projects to $\bar b(t)$ by its boundary
+condition, and $b_0(t+1)=A b_0(t)$ by reindexing. The remainder
+$f(t)-b_0(t)+B b_0(t+\rho)$ lies in $D$ and has the same transition
+law by commutation. Solve on this line and add the solution to $b_0$.
+A homogeneous solution projects to zero by induction and so vanishes
+by the line case. This proves uniqueness as well.
+\end{proof}
+
+\subsubsection*{An invariant lift}
+\begin{lemma}\label{lem:liftfield}
+There is a smooth divergence-free vector field $Z$ for the invariant
+volume $\mu$ with $dp(Z)=1$ and $F_* Z=Z$.
+\end{lemma}
+\begin{proof}
+The area form $\omega=(\iota_e\mu)|_V$ on the fibres is independent of
+the chosen lift $e$, since three vertical vectors are dependent. Hence
+$F$ preserves it between fibres. Locally $\mu=dt\wedge\omega_t$ in
+bundle coordinates with $p=t$. Since $p_*\mu$ is invariant under the irrational rotation, it is
+Lebesgue.
+For every smooth $q$ on the circle,
+\[
+ \int_S(q\circ p)\operatorname{div}_\mu e\,d\mu=-\int_S q'(p)\,d\mu=0 .
+\]
+Thus $\operatorname{div}_\mu e$ has zero mean on every fibre by smoothness.
+We first construct a divergence-free lift $e_0$. On a bundle chart over
+an interval write $\omega_t=r_t\omega_*$ with $\omega_*$ the area of a
+fixed metric on $\Sigma$. Solve
+$\operatorname{div}_*\nabla_* w_t=-r_t\operatorname{div}_\mu e$
+with $w_t$ of zero mean on $\Sigma$. The right side has zero integral against
+$\omega_*$ and the inverse Laplacian on mean-zero functions is continuous
+in the smooth topology by elliptic theory, giving smooth dependence on
+$t$. The vertical correction $r_t^{-1}\nabla_*w_t$ has divergence
+$-\operatorname{div}_\mu e$ for $\mu$, since the vertical divergence
+of $U$ is $r_t^{-1}\operatorname{div}_*(r_tU)$.
+Patch the corrections by a partition
+of unity from the base, whose weights have zero vertical derivatives,
+and add the result to $e$.
+
+Keep the original $i_t$ for the cohomology coordinates.
+For fields write $(F^*e_0)(x)=(DF_x)^{-1}e_0(Fx)$. The field
+$g=F^*e_0-e_0$ is vertical and divergence free since $F$ preserves
+$dp$ and $\mu$. For a vertical field the divergence is precisely its
+fibre divergence for $\omega_t$, so $\alpha=\iota_g\omega$ is closed
+on each fibre. Its classes $f(t)=[i_t^*\alpha]$ are smooth and satisfy
+$f(t+1)=Af(t)$. Apply Lemma~\ref{lem:fibreequation} and represent the
+solution $b(t)$ by a smooth fibrewise closed vertical one-form $\beta$.
+Indeed, the boundary relation is the transition law for the classes,
+so one may use fixed closed representatives of a basis in each bundle
+chart and patch with weights from the base. Since $Fi_t=i_{t+\rho}G_t$,
+the class of $i_t^*(\alpha-(I-F^*)\beta)$ is
+$f(t)-b(t)+B b(t+\rho)=0$. Consequently
+\[
+                   \alpha-(I-F^*)\beta=d_V h
+\]
+for a smooth function $h$, where $d_V$ denotes the fibre differential.
+To see smoothness, on each bundle chart apply the fixed mean-zero
+inverse Laplacian to the divergence of the metric dual of the exact
+form. This recovers a primitive, and base weights again patch the
+primitives without changing their vertical differentials.
+
+Write $h=c+u\circ F-u$ by \eqref{eq:CR}. Then
+$\alpha=(I-F^*)(\beta-d_Vu)$ since $F^*$ commutes with $d_V$.
+Define $W$ vertically by $\iota_W\omega=\beta-d_Vu$. This form is
+fibrewise closed, so $W$ is divergence free. For every vertical $v$
+we have
+\[
+ (F^*\iota_W\omega)_x(v)=\omega_{Fx}(W(Fx),DF_xv)
+       =\omega_x((DF_x)^{-1}W(Fx),v).
+\]
+Thus $\iota_{W-F^*W}\omega=\alpha=\iota_g\omega$, giving $W-F^*W=g$
+by nondegeneracy. Consequently $Z=e_0+W$ has $dp(Z)=1$ and
+$F^*Z=e_0+g+W-g=Z$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:onefixed}]
+Let $Z_t$ be the flow of the field just constructed. It commutes with $F$.
+Since $Z_t$ preserves $dp$ and $\mu$, it transports the fibre area forms.
+Consequently
+\[
+             P=Z_1|_\Sigma,\qquad Q=Z_{-\rho}F|_\Sigma
+\]
+are commuting area-preserving diffeomorphisms of $\Sigma$. They induce
+$A,B$ on $E$, since interpolating between $e$ and $Z$ through
+$(1-s)e+sZ$ preserves unit base speed, giving isotopies of the two maps.
+The flow of $Z$ identifies $S$ with the mapping torus of $P$, in which
+\[
+                      F[x,t]=[Qx,t+\rho].
+\]
+Indeed $FZ_t x=Z_{t+\rho}Qx$. The pair $P,Q$ acts minimally together.
+A nonempty proper closed subset $K$ invariant under both would give a
+closed $F$-invariant subset, the image of $K\times[0,1]$, meeting
+$\Sigma$ exactly in $K$, since reducing $t+\rho$ modulo one applies
+only an integral power of $P$, and likewise for the inverse.
+The fixed set of any power of either map is closed and invariant
+under both by commutation. Thus a power with even one fixed point
+is the identity.
+
+Let $h=\dim E$. If $h\ne2$, choose $N$ divisible by all the eigenvalue
+orders in Lemma~\ref{lem:fibreclasses}, taking $N=1$ if $h=0$.
+The Lefschetz numbers of $P^N$ and $Q^N$ are both $2-h\ne0$ since the
+surface is connected and oriented, the maps preserve orientation and
+each trace on $H^1$ is $h$. Thus $P^N=Q^N=I$. Every joint orbit then
+has at most $N^2$ points, contrary to minimality on a surface.
+
+If $h=2$, each of $P,Q$ is the identity or has no fixed point. In either
+case its trace on $H^1$ is two, by Lefschetz vanishing in the latter case.
+Both determinants are one by preservation of the nondegenerate
+cup-product pairing in dimension two. Thus both characteristic polynomials
+are $(T-1)^2$. If $A=I$ take a nonzero fixed vector of $B$. Otherwise
+$\ker(A-I)$ is a line preserved by $B$, on which $B$ must act by one.
+In both cases there is a nonzero common fixed vector, contradicting
+Lemma~\ref{lem:fibreclasses}.
+\end{proof}
+
+\subsection{Proofs of Theorem~\ref{thm:dim4} and Corollary~\ref{cor:dim4}}
 
 \begin{proof}[Proof of Theorem~\ref{thm:dim4}]
-By Lemma~\ref{lem:loss}, $X$ has no zeros, so the Euler characteristic of $M$ vanishes. By Poincar\'e duality
-$\chi(M)=2-2b_1(M)+b_2(M)$, so $b_1(M)=0$ is impossible.
+By Lemma~\ref{lem:loss} the field $X$ has no zeros, so Poincar\'e--Hopf
+and duality give $0=\chi(M)=2-2b_1(M)+b_2(M)$. Thus $b_1(M)\ge1$.
+Apply Proposition~\ref{prop:reduction} to any primitive class.
+If $b_1(M)=2$, the fixed dimension in \eqref{eq:W} is one, contradicting
+Proposition~\ref{prop:onefixed}.
 
-(1) A vector field without zeros generates a locally free action of $\R$, and a cohomology-free vector field is
-globally hypoelliptic \cite[Theorem~3.10]{FoA}. If $b_1(M)\geq3=\dim M-1$, then by \cite[Theorem~B(ii)]{Sa} the
-flow is smoothly conjugate to a translation flow on a compact nilmanifold. This nilmanifold carries a globally
-hypoelliptic vector field, so it is a torus by \cite[Theorem~A]{Sa}. Hence $M$ is diffeomorphic to $\T^4$,
-$b_1(M)=4$, and the linear flow, being cohomology free, is Diophantine.
+(1) If $b_1(M)\ge3$, then \eqref{eq:W} and Lemma~\ref{lem:twofixed} give
+a diffeomorphism $P:S\to\T^3$ with $P\circ F=P+\alpha$ and $\alpha$
+Diophantine. The map
+\[
+ [x,s]\longmapsto(P(x)+s\alpha,s\bmod1)
+\]
+identifies $M_F$ with $\T^4$ and takes the unit suspension to the linear
+flow of vector $(\alpha,1)$. Indeed, the inverse sends $(z,t)$ to
+$[P^{-1}(z-s\alpha),s]$ for any real lift $s$ of $t$, independently of
+the lift by the gluing relation. For $0\ne m\in\Z^3$ and $k\in\Z$,
+\[
+ |m\cdot\alpha+k|\ge\dist(m\cdot\alpha,\Z)
+ \ge C|m|^{-\tau}\ge C|(m,k)|^{-\tau}
+\]
+with $\tau\ge0$. For $m=0$ and $k\ne0$ the left side is at least one.
+Hence $|m\cdot\alpha+k|\ge\min(C,1)|(m,k)|^{-\tau}$ for every nonzero $(m,k)$.
+Multiplication by $|c|>0$ to recover $X$ preserves this Diophantine
+condition. In particular $b_1(M)=4$.
 
-(2) Let $b_1(M)=1$. Proposition~\ref{prop:reduction} gives $S$ and $F$, with $\dim S=3$, and \eqref{eq:H}.
-Suppose that \eqref{eq:16} held for both cocycles of $F$. By Theorem~\ref{thm:criterion}, $F$ would be smoothly
-conjugate to a translation of $\T^3$, which is isotopic to the identity. Then $F^*$ would be the identity on
-$H^1(S;\R)\cong\R^3$, contradicting \eqref{eq:H}. So for one of the two cocycles there are no $\Lambda$, $n_i$
-and $y_i$ as in \eqref{eq:16}, which means that $\min_yR^A_n(y)\to\infty$.
+(2) If $b_1(M)=1$, then \eqref{eq:W} gives \eqref{eq:H}. For the
+determinant conclusion it suffices that the fixed dimension be less
+than three. If \eqref{eq:16} held for both cocycles of $F$, even along
+different sequences, Theorem~\ref{thm:criterion} would conjugate $F$
+to a translation of $\T^3$, which fixes three dimensions in first
+cohomology. For each $A$ the functions $R_n^A$ are continuous on compact
+$S$ since $W_n^A\ge I/(n+1)$ by the term $j=0$. If their minima do not
+tend to $+\infty$, they are bounded above along an increasing subsequence.
+Choosing minimizers gives \eqref{eq:16} for that $A$. Thus for at least
+one fixed cocycle the minima tend to $+\infty$.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:dim4}]
-If the conjecture holds, every such manifold carrying a cohomology-free vector field is $\T^4$ and has $b_1=4$.
-This gives (a). It also gives (b): for $F$ as in (b), Lemma~\ref{lem:susp} makes the suspension flow on the
-closed oriented four-manifold $M_F$ cohomology free, and the Wang sequence with \eqref{eq:H} gives
-$b_1(M_F)=1$. Conversely, assume (a) and (b) and let $X$ be cohomology free on $M$. By
-Theorem~\ref{thm:dim4}, $b_1(M)\geq1$; $b_1(M)=1$ is excluded by part (2) and (b), $b_1(M)=2$ by (a), and part (1)
-gives the conclusion. For the last sentence: if some $F$ as in (b) exists, it violates \eqref{eq:16} for one
-cocycle by the proof of Theorem~\ref{thm:dim4}(2); if none exists, the statement about every such $F$ is empty.
+Proposition~\ref{prop:onefixed} proves (a).
+A diffeomorphism of the kind excluded in (b) suspends by Lemma~\ref{lem:susp} to a
+cohomology-free flow on a closed connected four-manifold, oriented
+because the diffeomorphism preserves orientation. By \eqref{eq:W} its
+first Betti number is one, so it cannot be a four-torus. Conversely,
+if (b) holds, Theorem~\ref{thm:dim4} leaves only part (1).
+By the fixed-dimension argument above, any diffeomorphism of the kind excluded in (b)
+violates \eqref{eq:16} for at least one cocycle. This proves the last
+assertion.
 \end{proof}
+
+\emph{The discrete form.} If (b) holds, Proposition~\ref{prop:onefixed}
+leaves at least two fixed dimensions for every orientation-preserving
+cohomology-free diffeomorphism of a closed connected oriented
+three-manifold. Lemma~\ref{lem:twofixed} gives smooth conjugacy to a
+Diophantine translation. Conversely, every translation of $\T^3$
+fixes three dimensions, so the discrete classification implies (b).
 
 \subsection{The return map}\label{sec:return}
-From here to the end of the section, $F$ denotes an orientation-preserving cohomology-free diffeomorphism of a closed
-connected oriented three-manifold $S$ satisfying \eqref{eq:H}. Such an $F$ exists if and only if some closed
-oriented four-manifold with $b_1=1$ carries a cohomology-free flow, by Proposition~\ref{prop:reduction} and the
-proof of Corollary~\ref{cor:dim4}. We write $F^\sharp$ for the action of $F^*$ on $H^1(S;\R)$.
-
-\begin{proposition}\label{prop:roots}
-Let $G$ be a cohomology-free diffeomorphism of a closed connected manifold $S$. For every $j$, all eigenvalues of
-$G^*$ on
-$H^j(S;\R)$ are roots of unity.
-\end{proposition}
-
-\begin{proof}
-Choose smooth closed $j$-forms $\omega_1,\dots,\omega_b$ representing a basis of $H^j(S;\R)$ and smooth cycles
-$c_1,\dots,c_b$ such that the matrix of periods $\int_{c_i}\omega_l$ is invertible. The matrix of $(G^n)^*$ in
-this basis is determined by the periods $\int_{c_i}(G^n)^*\omega_l$, which are bounded by
-$C\sup\|DG^n\|^j$. By Corollary~\ref{cor:entropy} this is $e^{o(n)}$ as $n\to\infty$, so the spectral radius of $G^*$ on
-$H^j(S;\R)$ is at most one. The same holds for $G^{-1}$, so all eigenvalues have modulus one. Since $G^*$
-preserves the image of $H^j(S;\Z)$, a lattice, the eigenvalues are algebraic integers all of whose conjugates
-have modulus one, and by Kronecker's theorem \cite{Kr} they are roots of unity.
-\end{proof}
-
-Nontrivial Jordan blocks are not excluded. For $F$ as above two cases remain:
+Write $F^\sharp=F^*|_{H^1(S;\R)}$ for an orientation-preserving
+cohomology-free diffeomorphism of a closed connected oriented
+three-manifold $S$. We now assume \eqref{eq:H}, the case
+$b_1(M)=1$ of \eqref{eq:W}. By Proposition~\ref{prop:roots} the
+possibilities are
 \begin{itemize}
-\item[(A)] $b_1(S)>0$, and the eigenvalues of $F^\sharp$ are roots of unity different from $1$;
-\item[(B)] $b_1(S)=0$, that is, $S$ is a rational homology sphere, and \eqref{eq:H} is an empty condition.
+\item[(A)] $b_1(S)>0$ and the eigenvalues of $F^\sharp$ are roots of
+unity different from one,
+\item[(B)] $b_1(S)=0$, so $S$ is a rational homology sphere.
 \end{itemize}
 
 \begin{proposition}\label{prop:T3}
-The manifold $S$ is not homotopy equivalent to $\T^3$.
+Under \eqref{eq:H}, $S$ is not homotopy equivalent to $\T^3$.
 \end{proposition}
-
 \begin{proof}
-A cohomology-free map is minimal, so $F$ has no fixed point and its Lefschetz number vanishes. If $S$ were
-homotopy equivalent to $\T^3$, its rational cohomology ring would be the exterior algebra on $H^1$, and the
-Lefschetz number of $F$ would be $\sum_j(-1)^j\tr\Lambda^jF^\sharp=\det(I-F^\sharp)$, which is nonzero by
-\eqref{eq:H}.
+Minimality rules out fixed points, so the Lefschetz number is zero.
+For a homotopy three-torus the rational cohomology ring is exterior on
+$H^1$, giving Lefschetz number
+$\sum_j(-1)^j\tr(\Lambda^j F^\sharp)=\det(I-F^\sharp)\ne0$
+by \eqref{eq:H}.
 \end{proof}
+For a one-dimensional fixed space this determinant would vanish.
+Proposition~\ref{prop:onefixed} instead used Lefschetz numbers on the
+surface fibres after constructing an invariant transverse field.
 
 \subsection{Powers}
-In case (A) some power $(F^\sharp)^N$ is unipotent, so $F^N$ fixes a nonzero class in $H^1(S;\R)$. One would like
-to replace $F$ by $F^N$, and for this one needs $F^N$ to be cohomology free. Whether this is automatic was asked
-by Luz and dos Santos; see \cite{LdS} and \cite[Problem~5.2]{KoT}.
-
+The question of Luz and dos Santos \cite{LdS,KoT} is the following.
 \begin{question}\label{q:power}
-If $F$ is a cohomology-free diffeomorphism, is $F^N$ cohomology free for every $N\geq1$?
+If $F$ is a cohomology-free diffeomorphism, is $F^N$ cohomology free for
+every $N\ge1$?
 \end{question}
 
 \begin{proposition}\label{prop:power}
-Suppose that case \textup{(A)} holds, that $(F^\sharp)^N$ is unipotent and that $F^N$ is cohomology free. Then the
-mapping torus $M_{F^N}$ is a closed oriented four-manifold with $b_1=2$ carrying a cohomology-free flow.
+Let $G$ be a diffeomorphism of a closed connected manifold $S$. If
+$H=G^N$ is cohomology free for some $N\ge1$, then for $K=\Z$ or $\R$
+\[
+ \ker((G^*)^N-I\mid H^1(S;K))=\ker(G^*-I\mid H^1(S;K)).
+\]
 \end{proposition}
-
 \begin{proof}
-By Lemma~\ref{lem:susp} the suspension flow on $M_{F^N}$ is cohomology free. By the Wang sequence,
-$b_1(M_{F^N})=1+\dim\ker((F^\sharp)^N-I)\geq2$, because a unipotent map of a nonzero space has a nonzero fixed
-vector. If $b_1(M_{F^N})\geq3$, Theorem~\ref{thm:dim4}(1) shows that $M_{F^N}$ is diffeomorphic to $\T^4$. The
-exact homotopy sequence of the fibration $S\to M_{F^N}\to S^1$ then gives $\pi_j(S)=0$ for $j\geq2$ and
-$\pi_1(S)\cong\Z^3$, so $S$ is aspherical with fundamental group $\Z^3$ and therefore homotopy equivalent to
-$\T^3$. This contradicts Proposition~\ref{prop:T3}.
+Let $z$ be an integral class fixed by $H^*$. As in
+Lemma~\ref{lem:twofixed}, use \eqref{eq:CR} for $H$ to obtain a circle
+representative $p$ of $z$ with $p\circ H=p+\rho$. Since $G$ commutes
+with $H$,
+\[
+ (p\circ G-p)\circ H=(p+\rho)\circ G-(p+\rho)=p\circ G-p.
+\]
+This circle difference is constant by minimality of $H$, so $G^*z=z$.
+The other inclusion is immediate. Rational elimination gives the result
+over $\R$ from the integral case.
 \end{proof}
 
-So a positive answer to Question~\ref{q:power} would move case (A) into statement (a) of
-Corollary~\ref{cor:dim4}. Case (B) is not reached in this way, since there no power acquires a fixed class.
+In case (A), take $N$ divisible by the orders of all the eigenvalues
+of $F^\sharp$. Then $(F^\sharp)^N$ is unipotent on a nonzero space and
+has a nonzero fixed vector. Proposition~\ref{prop:power} shows that $F^N$
+cannot be cohomology free. A positive answer to Question~\ref{q:power} would therefore
+exclude (A), leaving (B) undecided.
 
 The obstruction in Question~\ref{q:power} is a twisted form of \eqref{eq:CR}. For a distribution $D$ on $S$
-and a diffeomorphism $G$ of $S$ write $D\circ G$ for the image of $D$ under the Koopman operator of $G$.
+and a diffeomorphism $G$ of $S$ define the distribution $D\circ G$ by
+\[
+(D\circ G)(h)=D(h\circ G^{-1}),\qquad h\in C^\infty(S,\C).
+\]
+Then $(D\circ G)\circ G'=D\circ(G\circ G')$, and if $G$ preserves $\mu$ and $D=v\,d\mu$ with $v$ integrable,
+then $D\circ G=(v\circ G)\,d\mu$.
 
 \begin{proposition}\label{prop:twist}
 Let $G$ be a cohomology-free diffeomorphism of a closed connected manifold with invariant measure $\mu$, let
@@ -975,9 +1617,8 @@ D_k\circ G=\frac1N\sum_j\omega^{-jk}D\circ G^{j+1}=\omega^k\,\frac1N\sum_j\omega
 \]
 the index running over a full residue system. Summing over $k$ and using $\sum_k\omega^{-jk}=N\delta_{j0}$ gives
 $\sum_kD_k=D$. For uniqueness, if $\sum_kE_k=0$ with $E_k\circ G=\omega^kE_k$, apply $G^j$ for
-$j=0,\dots,N-1$; the Vandermonde matrix $(\omega^{jk})$ is invertible, so every $E_k$ vanishes. The component
-$D_0$ is $G$-invariant, so it vanishes on coboundaries and is a multiple of $\mu$ by \eqref{eq:CR}. This gives the
-last statement: a distribution with $D\circ G=\omega^kD$ is $G^N$-invariant, and it is a multiple of $\mu$ only
+$j=0,\dots,N-1$. The Vandermonde matrix $(\omega^{jk})$ is invertible, so every $E_k$ vanishes. The component
+$D_0$ is $G$-invariant, so it vanishes on coboundaries and is a multiple of $\mu$ by \eqref{eq:CR}. For the last statement, a distribution with $D\circ G=\omega^kD$ is $G^N$-invariant, and it is a multiple of $\mu$ only
 if it is zero or $k\equiv0$.
 \end{proof}
 
@@ -995,18 +1636,32 @@ no nonzero continuous function $v$ with $v\circ G=\omega v$ for a root of unity 
 
 \begin{proof}
 Let $Z$ be a minimal set of $G^N$. The sets $Z,GZ,\dots,G^{N-1}Z$ are minimal for $G^N$, so any two of them are
-equal or disjoint, and their union is closed and $G$-invariant, hence the whole manifold. A connected space is
-not a disjoint union of two or more nonempty closed sets, so $Z$ is the whole manifold. If $v$ is continuous
+equal or disjoint, and their union is closed and $G$-invariant, hence the whole manifold. A connected space admits
+no finite partition into two or more nonempty closed sets, so $Z$ is the whole manifold. If $v$ is continuous
 with $v\circ G=\omega v$ and $\omega^N=1$, then $v$ is $G^N$-invariant, hence constant, and $\omega\neq1$ forces
 $v=0$.
 \end{proof}
 
-So a twisted invariant distribution at a root of unity, if there is one, is not a continuous density, and a
-negative answer to Question~\ref{q:power} would come either from a singular twisted invariant distribution or
-from a failure of closed range.
+Suppose now that $G$ is cohomology free and that $G^N$ acquires a new fixed
+integral class $z$. Let $p_0$ represent $z$ and lift
+$p_0\circ G^N-p_0$ to a smooth real function $h$. If
+$h=c+u\circ G^N-u$, the proof of Proposition~\ref{prop:power} with
+$p=p_0-u$ and minimality from Lemma~\ref{lem:powers-minimal} would give
+$G^*z=z$, a contradiction. Thus this $h$ fails the cohomological equation
+for $G^N$.
+
+For cohomology-free $G$, a twisted invariant distribution at a nontrivial root of unity cannot have
+a continuous density by Lemma~\ref{lem:powers-minimal}. A
+negative answer to Question~\ref{q:power} would come either from a twisted invariant distribution of this kind
+or from a failure of closed range. Indeed, if the range of a twisted
+operator is closed and proper, Hahn--Banach gives a nonzero distribution
+annihilating it. For $U-\omega^k$ this means $D\circ G=\omega^{-k}D$.
 
 The question can also be put in terms of coverings. The cyclic $N$-fold cover of $M_G$ that unwraps the circle
-direction is $M_{G^N}$, and the lifted flow is the suspension flow of $G^N$ run at speed $1/N$. By
+direction is $M_{G^N}$ via $[x,s]\mapsto[x,Ns]$. The relation
+$[x,Ns+N]=[G^Nx,Ns]$ makes this map well defined, and local sections of the
+circle covering show that it has $N$ sheets. The lifted flow therefore has
+speed $1/N$ in the suspension coordinate of $M_{G^N}$. By
 Lemma~\ref{lem:susp} the lifted flow is cohomology free if and only if $G^N$ is. In the four-dimensional setting
 Question~\ref{q:power} is therefore a case of the question whether a cohomology-free vector field lifts to a
 cohomology-free vector field on a finite cover, which is \cite[Problem~5.3]{KoT}.
@@ -1014,35 +1669,42 @@ cohomology-free vector field on a finite cover, which is \cite[Problem~5.3]{KoT}
 \section{Open problems}\label{sec:open}
 
 \begin{enumerate}
-\item \emph{The determinant bound.} Does every cohomology-free diffeomorphism or flow satisfy \eqref{eq:16} for
-both cocycles? By Theorem~\ref{thm:criterion} this is equivalent to Katok's conjecture, and by
-Corollary~\ref{cor:dim4} its restriction to diffeomorphisms of three-manifolds satisfying \eqref{eq:H} is
-statement (b). Our argument stops at Proposition~\ref{prop:log}: the superadditivity \eqref{eq:superadd} loses
-$c_*\log(2+b-a)$ at each cut, the doubling argument sums these losses to $C\log(2+n)$, and
-Remark~\ref{rem:skew} shows that the conclusions of Theorem~\ref{thm:endpoint} cannot do better. What is missing
-is a use of \eqref{eq:CR} that bounds $R^A_n$ at one point for infinitely many $n$. The situation resembles the
-proof of Zimmer's conjecture by Brown, Fisher and Hurtado \cite{BFH}, where uniform subexponential growth of
-derivatives is established first and an invariant metric is then obtained from strong property~(T).
-Corollary~\ref{cor:entropy} provides the first step here, and we have no substitute for the second.
+\item \emph{The determinant bound.} Does every cohomology-free
+diffeomorphism or flow satisfy \eqref{eq:16} for both cocycles? By
+Theorem~\ref{thm:criterion} this is equivalent to Katok's conjecture.
+By Corollary~\ref{cor:dim4}, for flows on closed connected oriented
+four-manifolds it suffices to prove \eqref{eq:16} for orientation-preserving
+cohomology-free diffeomorphisms of closed connected oriented
+three-manifolds satisfying \eqref{eq:H}.
+Proposition~\ref{prop:log} gives a logarithmic upper bound.
+The superadditivity \eqref{eq:superadd} loses $c_*\log(2+b-a)$ at each
+cut, the doubling argument sums these losses to $C\log(2+n)$, and
+Remark~\ref{rem:skew} shows that the conclusions of
+Theorem~\ref{thm:endpoint} cannot do better. What is missing is a use
+of \eqref{eq:CR} that bounds $R^A_n$ at one point for infinitely many
+$n$. The situation resembles the proof of Zimmer's conjecture by Brown,
+Fisher and Hurtado \cite{BFH}, where uniform subexponential growth of
+derivatives is established first and an invariant metric is then obtained
+from strong property~(T). Corollary~\ref{cor:entropy} provides the first
+step here, and we have no substitute for the second.
 
-\item \emph{First Betti number two.} Is there a cohomology-free vector field on a closed oriented four-manifold
-with $b_1=2$? This is statement (a) of Corollary~\ref{cor:dim4}. By \cite{RH} such a field fibres over a
-Diophantine linear flow on $\T^2$ with surface fibres. The proof of Theorem~\ref{thm:dim4}(2) stops here for two
-reasons. Over a circle the flow is a suspension, and the criterion can be applied to the return map, whose
-conjugacy to a translation contradicts \eqref{eq:H}; over $\T^2$ there is no return map. And the criterion
-applied to the flow itself excludes $b_1=2$ only if \eqref{eq:16} is known, which is the first problem.
+\item \emph{Powers and finite covers.} Question~\ref{q:power}.
+Proposition~\ref{prop:power} rules out cohomology freeness of a power
+whenever it acquires a new fixed class in first cohomology. It remains
+unknown whether such an example exists. By Proposition~\ref{prop:twist}
+and Lemma~\ref{lem:powers-minimal}, failure of cohomology freeness of
+a power requires a twisted invariant distribution at a nontrivial root
+of unity without a continuous density, or failure of closed range for
+a twisted coboundary operator.
 
-\item \emph{Powers and finite covers.} Question~\ref{q:power}. By Proposition~\ref{prop:twist} and
-Lemma~\ref{lem:powers-minimal} a counterexample needs a twisted invariant distribution at a root of unity that
-is not a continuous density, or a twisted coboundary operator without closed range. Our argument stops at this
-point: \eqref{eq:CR} controls the operator $U-I$ and gives no information on $U-\omega$ for a root of unity
-$\omega\neq1$.
-
-\item \emph{Rational homology spheres.} Is there a cohomology-free diffeomorphism of a closed three-manifold
-with $b_1=0$, for instance of the three-sphere? In case (B) our topological arguments stop, because each of them needs a nonzero class in
-$H^1(S;\R)$: the condition \eqref{eq:H} is empty, the Lefschetz number of an orientation-preserving
-diffeomorphism is zero, and Propositions~\ref{prop:roots}, \ref{prop:T3} and~\ref{prop:power} give nothing. Only
-Theorems~\ref{thm:endpoint} and~\ref{thm:criterion} apply, so this case depends entirely on the first problem.
+\item \emph{Rational homology spheres.} Is there a cohomology-free
+diffeomorphism of a closed oriented three-manifold with $b_1=0$, for
+instance of the three-sphere? In case (B) there is no nonzero first
+cohomology class on the section. Condition \eqref{eq:H} is empty, the
+Lefschetz number of an orientation-preserving diffeomorphism is zero,
+and no power can acquire a fixed class in degree one. The surface
+argument of Section~\ref{sec:onefixed} needs a circle factor on the
+section and gives no further restriction here.
 \end{enumerate}
 
 \section*{Code and data availability}
@@ -1054,7 +1716,8 @@ No code and no data were used. The source of the paper is kept in the repository
 \section*{Acknowledgments}
 The authors thank the contributors to the Math Brain project for the software and the archive of earlier
 arguments. The research programme uses Math Brain~\cite{MathBrainRepo,MathBrainPaper} and the Brain
-Framework~\cite{BrainFramework} to record calculations, objections and revisions.
+Framework~\cite{BrainFramework} to record calculations, objections and revisions. The work was carried out by
+multiple AI agents, Claude and Codex, connected to Math Brain and working inside the Brain Framework.
 
 \section*{Funding}
 The research of Y.~Shmalo presented in this paper was supported by the European Research Council (ERC) under the
@@ -1081,9 +1744,13 @@ Santos \cite{LdS} and its form for finite covers to Kocsard \cite{KoT}. The proo
 Corollary~\ref{cor:entropy} uses Pesin's entropy formula \cite{Pe}. The programme has used OpenAI Codex and
 Anthropic Claude for proof development and critical reading. Claude agents wrote the proofs out in full from the notes, and
 Codex agents developed independent proofs of the entropy statement. Independent Codex and Claude
-reviews checked the proofs. Claude (Anthropic, Fable) reviewed the paper and rewrote the exposition. No proof assistant was used. The authors directed and authorized the release of this
-paper, stand behind every mathematical claim, citation and any remaining error, and assume full scholarly
-responsibility.
+reviews checked the proofs. Claude (Anthropic, Fable) reviewed the paper and rewrote the exposition. Google Gemini read the version of
+15 December 2026 as an independent referee, and its corrections are made in this version. A Codex review
+supplied the extension of the section argument in Proposition~\ref{prop:reduction}
+to $b_1(M)=2$ and the discrete form of Corollary~\ref{cor:dim4}.
+A subsequent Codex review supplied the argument in Section~\ref{sec:onefixed}
+and the proof by invariant vector fields of Lemma~\ref{lem:twofixed}.
+No proof assistant was used.
 
 \begin{thebibliography}{MB2}
 \bibitem[BFH]{BFH} A.~Brown, D.~Fisher and S.~Hurtado, \emph{Zimmer's conjecture: subexponential growth, measure
@@ -1093,6 +1760,8 @@ rigidity, and strong property (T)}, Ann. of Math. (2) 196 (2022), no.~3, 891--94
 Geometric and probabilistic structures in dynamics, Contemp. Math. 469, Amer. Math. Soc., 2008, 197--213.
 \bibitem[FoA]{FoA} G.~Forni, \emph{On the Greenfield--Wallach and Katok conjectures}, preprint, 2007.
 arXiv:0706.3981.
+\bibitem[Fu]{Fu} H.~Furstenberg, \emph{Strict ergodicity and transformation of the torus}, Amer. J. Math. 83
+(1961), 573--601.
 \bibitem[GW]{GW} S.~J.~Greenfield and N.~R.~Wallach, \emph{Globally hypoelliptic vector fields}, Topology 12
 (1973), 247--253.
 \bibitem[Hu]{Hu} S.~Hurder, \emph{Problems on rigidity of group actions and cocycles}, Ergodic Theory Dynam.
