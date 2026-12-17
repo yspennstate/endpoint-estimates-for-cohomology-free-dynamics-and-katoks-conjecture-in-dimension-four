@@ -8,4 +8,4 @@ A smooth diffeomorphism or flow of a closed connected manifold is cohomology fre
 
 Paper: [endpoint-estimates-for-cohomology-free-dynamics-and-katoks-conjecture-in-dimension-four.pdf](endpoint-estimates-for-cohomology-free-dynamics-and-katoks-conjecture-in-dimension-four.pdf)
 
-DOI: [10.5281/zenodo.25250811](https://doi.org/10.5281/zenodo.25250811)
+DOI: [10.5281/zenodo.25343582](https://doi.org/10.5281/zenodo.25343582)
